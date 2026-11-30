@@ -38,7 +38,7 @@ def icon_global(name, stroke_width=None, viewbox=None, cls=None):
 
 
 def build(content_path: Path, templates_dir: Path, out_dir: Path,
-          landing_path: Path) -> None:
+          landing_path: Path, blog_path: Path) -> None:
     content = load_content(content_path)
 
     env = Environment(
@@ -60,6 +60,14 @@ def build(content_path: Path, templates_dir: Path, out_dir: Path,
     content["landing_pages"] = landing_pages
     content["pages_by_slug"] = {p["slug"]: p for p in landing_pages}
 
+    # Owner Guides (blog) live in content/blog_posts.yaml — each post renders
+    # through templates/blog_post.html.j2, the list through blog_index.html.j2
+    # to guides.html. Exposed as `posts` and `posts_by_slug`.
+    blog = load_content(blog_path) if blog_path.exists() else {"posts": []}
+    posts = blog.get("posts") or []
+    content["posts"] = posts
+    content["posts_by_slug"] = {p["slug"]: p for p in posts}
+
     targets = {
         "index.html.j2": out_dir / "index.html",
         "services.html.j2": out_dir / "services.html",
@@ -67,6 +75,7 @@ def build(content_path: Path, templates_dir: Path, out_dir: Path,
         "areas.html.j2": out_dir / "areas.html",
         "about.html.j2": out_dir / "about.html",
         "contact.html.j2": out_dir / "contact.html",
+        "blog_index.html.j2": out_dir / "guides.html",
         "privacy.html.j2": out_dir / "privacy.html",
         "terms.html.j2": out_dir / "terms.html",
         "robots.txt.j2": out_dir / "robots.txt",
@@ -83,6 +92,13 @@ def build(content_path: Path, templates_dir: Path, out_dir: Path,
     for page in landing_pages:
         out_path = out_dir / f"{page['slug']}.html"
         rendered = landing_template.render(page=page, **content)
+        out_path.write_text(rendered, encoding="utf-8")
+        print(f"  wrote {out_path.relative_to(ROOT)}")
+
+    post_template = env.get_template("blog_post.html.j2")
+    for post in posts:
+        out_path = out_dir / f"{post['slug']}.html"
+        rendered = post_template.render(post=post, **content)
         out_path.write_text(rendered, encoding="utf-8")
         print(f"  wrote {out_path.relative_to(ROOT)}")
 
@@ -109,11 +125,16 @@ def main():
         default=str(ROOT / "content" / "landing_pages.yaml"),
         help="Path to the SEO landing-page content file",
     )
+    parser.add_argument(
+        "--blog",
+        default=str(ROOT / "content" / "blog_posts.yaml"),
+        help="Path to the Owner Guides (blog) content file",
+    )
     args = parser.parse_args()
 
     print("Building Keyper site...")
     build(Path(args.content), Path(args.templates), Path(args.out),
-          Path(args.landing))
+          Path(args.landing), Path(args.blog))
     print("Done.")
 
 
