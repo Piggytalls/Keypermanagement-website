@@ -1669,3 +1669,272 @@ section {
     max-width: none;
   }
 }
+
+/* ==========================================================================
+   Multi-page refresh (Nov 2026): photo hero, page heroes, pillars,
+   comparison table, area cards, about and contact pages.
+   ========================================================================== */
+
+/* Header: active page + slightly tighter nav for 6 items */
+.main-nav ul { gap: 28px; }
+.main-nav a.active::after { width: 100%; }
+.main-nav a.active { color: var(--bark); }
+.site-header { box-shadow: 0 1px 0 rgba(62, 55, 37, 0.04); }
+
+/* Homepage hero photo */
+.hero-photo { background: var(--slate); }
+.hero-photo::before { display: none; }
+.hero-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(62, 55, 37, 0) 55%, rgba(62, 55, 37, 0.45) 100%);
+}
+.hero-photo .hero-card { z-index: 1; }
+
+/* Page hero (top of every inner page) */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(96px, 12vw, 150px) 0 clamp(72px, 9vw, 110px);
+  color: var(--paper);
+  background: var(--bark);
+}
+.page-hero-media { position: absolute; inset: 0; }
+.page-hero-media img { width: 100%; height: 100%; object-fit: cover; }
+.page-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(40, 35, 24, 0.86) 0%, rgba(40, 35, 24, 0.62) 50%, rgba(40, 35, 24, 0.25) 100%);
+}
+.page-hero-inner { position: relative; max-width: var(--container); }
+.page-hero h1 {
+  color: var(--paper);
+  font-size: clamp(2.2rem, 4.6vw, 3.5rem);
+  max-width: 18ch;
+  letter-spacing: -0.01em;
+}
+.page-hero-lede {
+  font-size: 1.15rem;
+  max-width: 560px;
+  color: rgba(244, 241, 233, 0.88);
+  margin: 0;
+}
+.eyebrow-light { color: rgba(244, 241, 233, 0.78); }
+.eyebrow-light::before { background: rgba(244, 241, 233, 0.6); }
+.breadcrumb-light, .breadcrumb-light a { color: rgba(244, 241, 233, 0.75); }
+.breadcrumb-light a:hover { color: var(--paper); }
+.breadcrumb-light { margin-bottom: 26px; }
+
+/* Pillars / one-off cards */
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 12px;
+}
+.pillar-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  padding: 34px 30px 30px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.pillar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: rgba(62, 55, 37, 0.22);
+}
+.pillar-card h3 { font-size: 1.25rem; margin-top: 18px; }
+.pillar-card p { color: var(--slate-soft); flex: 1; }
+.pillar-link {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--bark);
+  margin-top: 8px;
+}
+.price-tag {
+  position: absolute;
+  top: 30px;
+  right: 28px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: var(--bark);
+  background: var(--chalk);
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+.pillars .explore-links { margin-top: 40px; justify-content: center; }
+.center-cta { text-align: center; margin-top: 40px; }
+.muted { color: var(--slate-soft); }
+
+/* Area chips on the homepage */
+.area-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0 28px;
+}
+.area-chips a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.area-chips a:hover { border-color: var(--bark); }
+
+/* Handover feature band (services page) */
+.handover-feature { padding: 0 0 clamp(64px, 8vw, 100px); background: var(--paper); }
+.handover-feature-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: var(--chalk);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  padding: clamp(28px, 4vw, 48px);
+}
+.handover-feature-inner h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); max-width: 24ch; }
+.handover-feature-inner p { color: var(--slate-soft); max-width: 62ch; margin: 0; }
+.handover-feature-inner .btn { flex-shrink: 0; }
+
+/* Plan comparison table */
+.compare { background: var(--chalk); }
+.compare-wrap {
+  overflow-x: auto;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+}
+.compare-table { width: 100%; border-collapse: collapse; min-width: 560px; }
+.compare-table th, .compare-table td {
+  padding: 16px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.compare-table thead th {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--bark);
+}
+.compare-table th[scope="row"], .compare-table thead th:first-child {
+  text-align: left;
+  font-weight: 500;
+  color: var(--bark-soft);
+}
+.compare-table tbody tr:last-child th, .compare-table tbody tr:last-child td { border-bottom: none; }
+.compare-table .is-featured { background: rgba(240, 237, 226, 0.6); }
+.compare-table .tick svg { width: 20px; height: 20px; color: var(--bark); vertical-align: middle; }
+.compare-table .dash { color: var(--olive); }
+
+/* Areas page */
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.area-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  padding: 28px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.area-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.area-card h3 { font-size: 1.15rem; margin: 14px 0 6px; }
+.area-card p { color: var(--slate-soft); flex: 1; }
+.area-pin svg { width: 26px; height: 26px; color: var(--olive); }
+.area-footnote { text-align: center; color: var(--slate-soft); margin-top: 32px; }
+.area-footnote a { color: var(--bark); font-weight: 600; text-decoration: underline; }
+
+/* About page */
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px;
+  align-items: start;
+}
+.about-layout h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.about-layout p { color: var(--slate-soft); font-size: 1.05rem; }
+.about-promises {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  padding: 34px;
+  box-shadow: var(--shadow);
+}
+.about-promises h3 { font-size: 1.2rem; }
+.about-promises li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--bark-soft);
+}
+.about-promises li:last-child { border-bottom: none; }
+.about-promises svg { width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; color: var(--bark); }
+
+/* Contact page + better contrast for the contact intro */
+.contact .section-head p, .contact-intro { color: rgba(244, 241, 233, 0.8); }
+.contact-page h2 { color: var(--paper); }
+.contact-quick { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+/* Responsive */
+@media (max-width: 980px) {
+  .main-nav ul { gap: 20px; }
+  .pillar-grid, .area-grid { grid-template-columns: 1fr 1fr; }
+  .about-layout { grid-template-columns: 1fr; gap: 36px; }
+  .handover-feature-inner { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 720px) {
+  .pillar-grid, .area-grid { grid-template-columns: 1fr; }
+  .hero-photo { aspect-ratio: 4 / 3; }
+}
+
+/* Six-item nav: collapse to the menu button earlier so it never wraps */
+.main-nav a { white-space: nowrap; }
+@media (max-width: 1200px) {
+  .header-phone { display: none; }
+}
+@media (max-width: 1080px) {
+  .main-nav { display: none; }
+  .nav-toggle { display: block; }
+  .site-header.nav-open .main-nav {
+    display: block;
+    position: absolute;
+    top: 84px;
+    left: 0;
+    right: 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    padding: 8px 24px 24px;
+  }
+  .site-header.nav-open .main-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}
