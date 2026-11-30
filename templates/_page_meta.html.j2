@@ -1,4 +1,5 @@
-{% macro meta(title, description, slug, keywords=None, og_type='website') %}
+{% macro meta(title, description, slug, keywords=None, og_type='website', image=None) %}
+{% set og_img = business.domain ~ '/' ~ (image or 'assets/img/keyper-logo.png') %}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ title }}</title>
@@ -11,13 +12,13 @@
 <meta property="og:site_name" content="{{ business.legal_name }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
+<meta property="og:image" content="{{ og_img }}">
 <meta property="og:url" content="{{ business.domain }}/{{ slug }}">
 <meta property="og:locale" content="{{ seo.og_locale }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ title }}">
 <meta name="twitter:description" content="{{ description }}">
-<meta name="twitter:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
+<meta name="twitter:image" content="{{ og_img }}">
 <meta name="geo.region" content="{{ seo.geo_region }}">
 <meta name="geo.placename" content="{{ seo.geo_placename }}">
 {% endmacro %}

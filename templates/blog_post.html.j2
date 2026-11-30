@@ -10,7 +10,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-{{ pm.meta(post.title, post.description, post.slug ~ ".html", keywords=post.keywords, og_type="article") }}
+{{ pm.meta(post.title, post.description, post.slug ~ ".html", keywords=post.keywords, og_type="article", image=post.image) }}
 {% include "_head-assets.html.j2" %}
 
 <!-- Structured data: the article, published by the business record on the
