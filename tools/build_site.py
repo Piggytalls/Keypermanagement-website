@@ -62,6 +62,11 @@ def build(content_path: Path, templates_dir: Path, out_dir: Path,
 
     targets = {
         "index.html.j2": out_dir / "index.html",
+        "services.html.j2": out_dir / "services.html",
+        "plans.html.j2": out_dir / "plans.html",
+        "areas.html.j2": out_dir / "areas.html",
+        "about.html.j2": out_dir / "about.html",
+        "contact.html.j2": out_dir / "contact.html",
         "privacy.html.j2": out_dir / "privacy.html",
         "terms.html.j2": out_dir / "terms.html",
         "robots.txt.j2": out_dir / "robots.txt",
