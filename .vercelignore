@@ -1,0 +1,11 @@
+# Source and internal files: kept in the repo, never served on the website.
+.claude
+.tmp
+content
+templates
+tools
+workflows
+docs
+brand_assents
+CLAUDE.md
+requirements.txt
