@@ -1,0 +1,225 @@
+# ==========================================================================
+# Keyper blog ("Owner Guides") — one entry per article.
+#
+# Edit this file, then run: python3 tools/build_site.py
+# Each entry renders to <slug>.html via templates/blog_post.html.j2, appears
+# on guides.html (templates/blog_index.html.j2) and is added to sitemap.xml.
+#
+# RULES:
+# 1. Articles answer an owner's QUESTION (informational search), then point
+#    to the matching service page. They must not target a service page's
+#    own phrase (e.g. "handover inspection Paphos") — that page owns it.
+# 2. Practical, specific, local. No invented clients, addresses, statistics
+#    or review counts — same rule as the rest of the site.
+# 3. Legal/tax points stay general and tell the reader who to ask.
+# 4. Newest article first.
+# ==========================================================================
+
+posts:
+
+  - slug: leaving-your-paphos-home-empty-over-winter
+    date: "2026-12-01"
+    date_display: "1 December 2026"
+    read_time: "6 min read"
+    image: "assets/img/photos/inspections-villa.jpg"
+    eyebrow: "Owner Guide · Winter"
+    title: "Leaving Your Paphos Home Empty Over Winter: A Checklist | Keyper"
+    description: "A practical checklist for closing up a Paphos villa or apartment for winter: water, power, damp, pools, gardens and security, plus what to check after storms."
+    keywords: "leaving home empty winter Cyprus, closing up holiday home Paphos, winter checklist villa Cyprus, empty property Paphos"
+    h1: "Leaving your Paphos home empty over winter: a checklist"
+    lede: "Paphos winters are mild, but an empty house still has a hard time. Most of the damage we see in spring started as something small in December. This is the list we would work through before locking the door."
+    sections:
+      - heading: "Why winter is the risky season"
+        body:
+          - "Between November and March the coast gets most of its rain in a handful of heavy spells. Water that has nowhere to go finds its way through roof joints, under terrace doors and up through ground floor walls. With nobody living in the house there is no heating, no airflow and nobody to notice a damp patch while it is still small."
+          - "None of this is dramatic. It is the slow, quiet problems that cost money: a blocked gutter, a dripping tap, a pool that turns green over a few weeks."
+      - heading: "Before you leave: inside the house"
+        body:
+          - "Spend an hour on these the day before you fly. They prevent most of the call-outs we deal with in winter."
+        points:
+          - "Turn the water off at the mains, then open a tap to release pressure. If the pool, garden or a neighbour's system needs water, label the valve you left on."
+          - "Switch the water heater and any immersion off at the fuse board."
+          - "Empty and clean the fridge and leave its door propped open, or it will smell of mould in a month."
+          - "Leave internal doors and wardrobe doors open so air can move between rooms."
+          - "Put moisture absorbers in bathrooms, wardrobes and any room that faces north."
+          - "Unplug everything that does not need to stay on. Leave the router on if you have cameras or smart devices."
+          - "Take photos of every room. If something changes, you have a dated 'before' picture for your insurer."
+      - heading: "Before you leave: outside"
+        points:
+          - "Clear gutters, roof drains and terrace drains of leaves and sand. Blocked drains are the most common cause of winter water damage we see."
+          - "Check that shutters close fully and that terrace furniture, cushions and parasols are stored or tied down."
+          - "Switch irrigation to a winter setting or off, and check outside taps are not dripping."
+          - "Tell your neighbours you are away and leave them a local contact number."
+      - heading: "The pool and garden"
+        body:
+          - "A pool left untouched for a winter can cost far more to bring back than it would cost to look after. Even if nobody swims, keep the water balanced and run the pump for part of each day, or have someone do it for you. Gardens need much less in winter, but a monthly visit stops weeds and fallen branches getting out of hand before spring."
+      - heading: "After every storm"
+        body:
+          - "This is the part owners abroad cannot do themselves. After heavy rain someone should walk round the house and look at:"
+        points:
+          - "Ceilings and the tops of walls under the roof and terraces"
+          - "Floors by external doors and windows"
+          - "Ground floor walls for rising damp or tide marks"
+          - "The pool level, the plant room and any electrics outside"
+          - "Fallen branches, broken shutters or anything that has blown loose"
+      - heading: "Insurance: read the 'unoccupied' clause"
+        body:
+          - "Many home insurance policies limit cover if a property is left empty for more than a set number of days in a row, unless it is inspected regularly. The wording varies, so check yours and ask your broker what counts as an inspection. A dated photo report after every visit is the simplest way to show the house was being looked after."
+    service_cta:
+      heading: "We can do the winter checks for you"
+      body: "Keyper visits empty homes across Paphos, Peyia, Coral Bay, Tala and Chlorakas, checks them after storms and sends you photos the same day."
+      href: "plans.html"
+      label: "See our care plans"
+    related: [new-build-handover-checklist-cyprus, holiday-let-or-long-term-rental-paphos, questions-to-ask-a-property-manager-paphos]
+
+  - slug: new-build-handover-checklist-cyprus
+    date: "2026-12-01"
+    date_display: "1 December 2026"
+    read_time: "7 min read"
+    image: "assets/img/photos/hero-villa.jpg"
+    eyebrow: "Owner Guide · Buying"
+    title: "Buying a New-Build in Cyprus: What to Check Before Handover | Keyper"
+    description: "What to check on a new-build apartment or villa in Cyprus before you accept the keys: water, electrics, finishes, windows, pool and paperwork. A buyer's checklist."
+    keywords: "new build snagging checklist Cyprus, new build handover Cyprus what to check, snagging Paphos, buying off plan Cyprus handover"
+    h1: "Buying a new-build in Cyprus: what to check before handover"
+    lede: "Handover day is the moment defects are cheapest to get fixed. Once you have moved in, every crack and leak becomes an argument about whether it was there before. Here is what to look at, room by room."
+    sections:
+      - heading: "Why handover matters so much"
+        body:
+          - "Before handover the developer's team is still on site and the problem is clearly theirs. A few months later the site team has moved to the next project, and a fault that could have been fixed in an afternoon turns into weeks of emails."
+          - "Most buyers in Paphos are buying from abroad, so they either rush through handover on a short trip or accept the keys without seeing the property at all. Both are understandable. Both are how snags get missed."
+      - heading: "Water and plumbing"
+        body:
+          - "Water problems are the most expensive to find late, so start here."
+        points:
+          - "Run every tap and shower for a few minutes and look underneath for drips."
+          - "Fill basins and baths, then check they drain properly and the seals hold."
+          - "Flush each toilet and check the cistern stops filling."
+          - "Look for damp marks on ceilings below bathrooms and on walls behind them."
+          - "Find the water heater and solar panel, and check the pipes on the roof are insulated."
+      - heading: "Electrics and air conditioning"
+        points:
+          - "Test every socket, light and switch. A cheap plug-in socket tester helps."
+          - "Run each air conditioning unit on cooling and heating and check the drain pipe runs outside, not into a wall."
+          - "Check that the fuse board is labelled and that the main switch works."
+      - heading: "Doors, windows and finishes"
+        points:
+          - "Open and close every door, window and shutter. Look for gaps, sticking and broken handles."
+          - "Look along tiled floors in low light for cracked, hollow-sounding or uneven tiles."
+          - "Check silicone round baths, showers and kitchen worktops."
+          - "Look for paint splashes, chips and scratches on glass, frames and kitchen units."
+      - heading: "Outside, terraces and the pool"
+        points:
+          - "Check terraces slope away from the house and that drains are not blocked with building waste."
+          - "Look at the roof terrace for standing water and cracked waterproofing."
+          - "If there is a pool, run the pump and filter, check the lights and look for loose tiles."
+          - "Check boundary walls, gates and any irrigation the developer installed."
+      - heading: "Paperwork to ask for"
+        body:
+          - "Ask for warranties and manuals for appliances, air conditioning and the pool equipment, the keys and remote controls (count them), and the meter readings on the day. Your lawyer will tell you what else applies to your contract, such as the title deed position."
+      - heading: "Put it in writing"
+        body:
+          - "Whatever you find, send it to the developer as a numbered list with a photo of each item and agree a date for the repairs. Then check the work before you sign it off. A short list with photos gets fixed much faster than a long email."
+    service_cta:
+      heading: "Can't be there for handover?"
+      body: "Our Handover Check inspects the property for you, photographs every snag and sends you a numbered list for your developer within 48 hours. Then we go back and check the repairs."
+      href: "new-build-handover-inspection-paphos.html"
+      label: "About the Handover Check"
+    related: [leaving-your-paphos-home-empty-over-winter, questions-to-ask-a-property-manager-paphos, holiday-let-or-long-term-rental-paphos]
+
+  - slug: holiday-let-or-long-term-rental-paphos
+    date: "2026-12-01"
+    date_display: "1 December 2026"
+    read_time: "7 min read"
+    image: "assets/img/photos/cleaning-turnover.jpg"
+    eyebrow: "Owner Guide · Renting"
+    title: "Holiday Let or Long-Term Rental in Paphos? How to Choose | Keyper"
+    description: "Should you rent your Paphos property as a holiday let or to a long-term tenant? Income, effort, wear, rules and your own use compared, with questions to help you decide."
+    keywords: "holiday let vs long term rental Cyprus, renting out property Paphos, Airbnb Paphos rules, long term let Paphos landlord"
+    h1: "Holiday let or long-term rental in Paphos? How to choose"
+    lede: "If your Paphos home sits empty for most of the year, renting it out can cover the running costs and more. The first decision is the big one: short holiday stays or one long-term tenant. They suit very different owners."
+    sections:
+      - heading: "The short answer"
+        body:
+          - "A holiday let usually earns more per month in the season but takes far more work, wears the property faster and depends on bookings. A long-term let earns less per month but gives you steady income, much less day-to-day work and one household looking after the place."
+          - "The right choice depends less on the property and more on what you want from it."
+      - heading: "Holiday lets: what is involved"
+        body:
+          - "Every booking means a check-in, a clean, fresh linen, restocking and a check for damage before the next guests arrive. In July and August that can mean changeovers on the same day. Guests also expect quick answers when the Wi-Fi drops or the air conditioning stops."
+        points:
+          - "Higher income in the season, often little in winter"
+          - "You can block out weeks for your own holidays"
+          - "More wear on furniture, linen and the pool"
+          - "Needs reliable cleaning and someone on call locally"
+          - "Holiday lets must be registered with the Deputy Ministry of Tourism before you take bookings, and unregistered lets can be fined"
+      - heading: "Long-term lets: what is involved"
+        body:
+          - "Most of the work comes at the start: finding a good tenant, checking references, a clear written tenancy agreement and an inventory with photos. After that it is mainly rent collection, repairs when something breaks and an inspection now and then."
+        points:
+          - "Steady monthly income all year"
+          - "Less wear and much less day-to-day work"
+          - "You cannot use the property yourself during the tenancy"
+          - "Tenant choice and a proper contract matter more than anything else"
+          - "Ending a tenancy follows Cyprus rent law, so take advice before you sign"
+      - heading: "Questions to help you decide"
+        points:
+          - "Do you want to use the property yourself? If yes, a holiday let is usually the only option that allows it."
+          - "Is it close to the beach, the harbour or Coral Bay? Location drives holiday bookings far more than it drives long-term demand."
+          - "Do you need a predictable monthly income, for example to cover a mortgage?"
+          - "Who will deal with a broken boiler or a guest locked out at night?"
+          - "Have you checked the tax position? Rental income in Cyprus has to be declared, and the rules depend on where you are tax resident, so ask an accountant."
+      - heading: "Either way, protect the property"
+        body:
+          - "Whichever route you take, have a photographed inventory at the start, keep a record of every repair, and make sure your insurer knows the property is let. These three things settle most disputes before they start."
+    service_cta:
+      heading: "We manage both kinds of let"
+      body: "For holiday lets we handle guest check-ins, cleaning and changeovers. For long-term lets we find and look after tenants, collect rent and manage the end of the tenancy."
+      href: "rental-management-paphos.html"
+      label: "About rental management"
+    related: [questions-to-ask-a-property-manager-paphos, leaving-your-paphos-home-empty-over-winter, new-build-handover-checklist-cyprus]
+
+  - slug: questions-to-ask-a-property-manager-paphos
+    date: "2026-12-01"
+    date_display: "1 December 2026"
+    read_time: "5 min read"
+    image: "assets/img/photos/about-keys.jpg"
+    eyebrow: "Owner Guide · Choosing help"
+    title: "9 Questions to Ask a Property Manager in Paphos | Keyper"
+    description: "Choosing someone to look after your Paphos home while you are abroad? Nine questions to ask any property manager about visits, reports, keys, repairs, costs and insurance."
+    keywords: "choosing a property manager Cyprus, questions to ask property management company, key holder Paphos, property care company Paphos"
+    h1: "9 questions to ask a property manager in Paphos"
+    lede: "Handing over the keys to your home is a big step, especially from another country. Whoever you choose, these are the questions worth asking first, and the answers you should expect."
+    sections:
+      - heading: "1. How often will you visit, and what do you check?"
+        body:
+          - "Ask for the visit checklist itself, not a general promise. A good one covers water, electrics, damp, doors and windows, the pool and the garden, and changes with the season."
+      - heading: "2. What will I see after each visit?"
+        body:
+          - "You should get a dated report with photos, every time, without having to ask. If you only hear from your manager when something goes wrong, you have no way to know the visits are happening."
+      - heading: "3. Where are my keys kept, and who can use them?"
+        body:
+          - "Keys should be stored securely, coded rather than labelled with your address, and signed in and out. Ask who else can access them."
+      - heading: "4. What happens in an emergency?"
+        body:
+          - "Find out who answers the phone at night or at a weekend, and how fast someone can get to the house after a storm or a burst pipe."
+      - heading: "5. Who does the repairs, and how are they priced?"
+        body:
+          - "Some managers use their own team; others pass work to subcontractors and add a margin. Either can work, but you should know which, and agree a limit above which they ask you before spending."
+      - heading: "6. Are you insured?"
+        body:
+          - "Ask about public liability cover for work done at your property, and whether it covers the people who actually go there."
+      - heading: "7. What is in the price and what is extra?"
+        body:
+          - "Get the plan in writing: what is included each month, what is charged per visit or per job, and how much notice either side needs to end the agreement."
+      - heading: "8. Which areas do you cover?"
+        body:
+          - "A manager who is already in your village every week will reach you faster and spot problems sooner than one driving across the district for a single visit."
+      - heading: "9. Can I speak to the person who will visit my home?"
+        body:
+          - "You will be trusting this person with your house. A short call or a coffee before you sign tells you more than any brochure."
+    service_cta:
+      heading: "Ask us all nine"
+      body: "We're happy to answer every one of these before you decide, and we'll send you our visit checklist and a sample photo report."
+      href: "contact.html"
+      label: "Get a free quote"
+    related: [leaving-your-paphos-home-empty-over-winter, holiday-let-or-long-term-rental-paphos, new-build-handover-checklist-cyprus]
