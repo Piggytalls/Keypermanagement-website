@@ -334,3 +334,44 @@ pages:
       - question: "Do you handle repairs after water damage or damp?"
         answer: "Yes, and it's often the same job. Once the cause is fixed and the structure is dry, our team does the replastering, tiling and redecoration needed to make the room right again."
     related: [damp-treatment-waterproofing-paphos, villa-management-paphos, property-management-coral-bay]
+
+  - slug: new-build-handover-inspection-paphos
+    kind: service
+    area: Paphos
+    service_type: "New-Build Handover Inspection"
+    title: "New-Build Snagging & Handover Inspection in Paphos | Keyper"
+    description: "Independent handover inspection for new-build homes in Paphos. Room-by-room photo report in 48 hours, a snag list for your developer and a re-check."
+    keywords: "snagging inspection Paphos, new build inspection Cyprus, handover inspection Paphos, snagging survey Cyprus, new home inspection Paphos"
+    eyebrow: "Handover Check"
+    h1: "New-Build Handover Inspection in Paphos"
+    lede: "Before you accept the keys to a new home, have someone independent walk every room and write down what isn't right yet."
+    intro_heading: "Why handover is the moment that matters"
+    intro_body:
+      - "Off-plan buyers wait a long time for completion day, and when it arrives there is pressure to sign, take the keys and move on. Many are flying in for a few days, or can't be here at all."
+      - "Yet handover is when defects are cheapest to put right. A sticking door, a hollow tile, an air-conditioning unit that only cools, a terrace that holds water after rain: listed in writing at handover, these are the developer's job. Discovered six months later from abroad, they become an argument."
+    sections:
+      - heading: "What the Handover Check covers"
+        body: "A visual and functional walkthrough built around what actually goes wrong in new Cyprus homes. Every item is photographed and marked as fine, defective or unfinished."
+        points:
+          - "Flat roofs, roof terraces and balconies: falls, drainage and signs of ponding"
+          - "Doors, windows, shutters and fly screens: locks, seals, alignment and scratches"
+          - "Plumbing, water pressure, drainage and the solar water heater"
+          - "Electrics, lighting and every air-conditioning unit in heating and cooling"
+          - "Kitchens and bathrooms: units, appliances, tiling, grout and sealant"
+          - "Pool, pump room, irrigation and fencing on villas"
+      - heading: "A report your developer can act on"
+        body: "Within 48 hours you receive a photographed report with a numbered snag list laid out room by room, so the developer's site team can work straight down it. When they tell you the repairs are done, we go back and check, and send a short follow-up showing what is fixed and what is still open."
+      - heading: "If you can't be there on the day"
+        body: "We can attend the handover for you, count keys and fobs, photograph the meter readings, collect manuals and warranties, and keep the keys from day one. You can also join the walkthrough on a video call and see each item as we find it."
+      - heading: "What it is not"
+        body: "This is an inspection of finishes, fittings and services, not a structural survey. If we see something that looks structural, such as widening cracks or signs of movement, the report says so and recommends a licensed civil engineer rather than guessing. Questions about your contract and the developer's obligations belong with your lawyer, and the report gives them something concrete to work from."
+    faq:
+      - question: "How much does a handover inspection cost?"
+        answer: "Apartments start from €290 and villas from €450, including pool and garden. A re-inspection after the developer's repairs starts from €150. We confirm a fixed price before booking."
+      - question: "When should I book the inspection?"
+        answer: "As soon as your developer gives you a handover date. Ideally the inspection happens just before you sign the handover document, so the snag list can be attached to it."
+      - question: "Do I need to be in Cyprus?"
+        answer: "No. Most of our clients aren't. We coordinate access with the developer, carry out the inspection, and send the report by email. You can watch live on a video call if you'd like."
+      - question: "What happens after handover?"
+        answer: "That's up to you. Many owners ask us to keep the keys and look after the property from the first day, so the new home is never left empty and unchecked."
+    related: [damp-treatment-waterproofing-paphos, renovations-paphos, villa-management-paphos]

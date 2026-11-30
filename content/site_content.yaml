@@ -119,6 +119,7 @@ services:
     - {label: "Holiday home management", href: "holiday-home-management-paphos.html"}
     - {label: "Damp treatment & waterproofing", href: "damp-treatment-waterproofing-paphos.html"}
     - {label: "Renovations & upgrades", href: "renovations-paphos.html"}
+    - {label: "New-build handover inspection", href: "new-build-handover-inspection-paphos.html"}
     - {label: "Peyia", href: "property-management-peyia.html"}
     - {label: "Coral Bay", href: "property-management-coral-bay.html"}
     - {label: "Tala", href: "property-management-tala.html"}
