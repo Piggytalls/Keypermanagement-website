@@ -374,3 +374,15 @@ What the repo does control, and the rules that keep it working:
   this reopens the third-party-request/consent question the font
   self-hosting was solving, so a cookie-consent banner would likely be
   needed alongside it.
+
+## Owner Guides (blog), added Dec 2026
+- Content: `content/blog_posts.yaml` (rules block at the top). Templates:
+  `templates/blog_post.html.j2` (one page per post, `<slug>.html` at the
+  root) and `templates/blog_index.html.j2` (renders `guides.html`).
+- `tools/build_site.py` loads the file (`--blog`), exposes `posts` /
+  `posts_by_slug`, and the sitemap lists every post with its own date.
+- To add a guide: add an entry (newest first, 3 `related` slugs, a
+  `service_cta` pointing at the matching service page), run the build and
+  `tools/check_seo.py`. Linked from the footer Company column ("Owner Guides").
+- Guides answer owner questions and link to service pages; they must not
+  target a service page's own search phrase.
