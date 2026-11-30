@@ -1,0 +1,17 @@
+{% macro page_hero(p, crumb) %}
+<section class="page-hero">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="{{ p.image }}" alt="" width="1800" height="1000" fetchpriority="high">
+  </div>
+  <div class="container page-hero-inner">
+    <nav class="breadcrumb breadcrumb-light" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{{ crumb }}</span>
+    </nav>
+    <span class="eyebrow eyebrow-light">{{ p.eyebrow }}</span>
+    <h1>{{ p.h1 }}</h1>
+    <p class="page-hero-lede">{{ p.lede }}</p>
+  </div>
+</section>
+{% endmacro %}

@@ -1,0 +1,63 @@
+<!--
+  GENERATED FILE — do not hand-edit.
+  Source: content/site_content.yaml + templates/contact.html.j2
+  Rebuild with: python3 tools/build_site.py
+-->
+{% import "_page_meta.html.j2" as pm with context %}
+{% import "_page_hero.html.j2" as ph %}
+{% import "_contact_form.html.j2" as cf with context %}
+{% import "_spotlight.html.j2" as spot %}
+{% set p = site_pages.contact %}
+{% set subpage = true %}
+{% set active = "contact" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ pm.meta(p.title, p.description, "contact.html") }}
+{% include "_head-assets.html.j2" %}
+{{ pm.breadcrumb_ld("Contact", "contact.html") }}
+</head>
+<body>
+{% include "_header.html.j2" %}
+<main id="main">
+{{ ph.page_hero(p, "Contact") }}
+
+<section class="contact contact-page" id="contact">
+  <div class="container">
+    <div class="contact-layout">
+      <div data-reveal>
+        <span class="eyebrow">{{ contact.eyebrow }}</span>
+        <h2>{{ contact.heading }}</h2>
+        <p class="contact-intro">{{ contact.intro }}</p>
+        {{ cf.contact_info() }}
+        <div class="contact-quick">
+          <a href="https://wa.me/{{ business.whatsapp_number }}" class="btn btn-ghost" target="_blank" rel="noopener">{{ icon('whatsapp') }} WhatsApp us</a>
+          <a href="tel:{{ business.phone_href }}" class="btn btn-ghost">{{ icon('phone') }} Call now</a>
+        </div>
+      </div>
+      {{ cf.contact_form("contact.html?sent=true#contact") }}
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">Before you get in touch</span>
+      <h2>Quick answers</h2>
+    </div>
+    <div class="faq-list" data-reveal>
+      {%- for item in faq["items"][-4:] %}
+      <div class="faq-item">
+        <button class="faq-question">{{ item.question }}<span class="plus"></span></button>
+        <div class="faq-answer"><p>{{ item.answer }}</p></div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>

@@ -4,6 +4,8 @@
   Rebuild with: python3 tools/build_site.py
 -->
 {% import "_spotlight.html.j2" as spot %}
+{% import "_contact_form.html.j2" as cf with context %}
+{% set active = "" %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -155,8 +157,8 @@
       </div>
     </div>
 
-    <div class="hero-visual" data-reveal>
-      {{ icon('hero-glyph', cls='glyph') }}
+    <div class="hero-visual hero-photo" data-reveal>
+      <img src="{{ hero_image.src }}" alt="{{ hero_image.alt }}" width="1200" height="1500" fetchpriority="high">
       <div class="hero-card">
         <span class="icon-badge">{{ icon(hero.card.icon) }}</span>
         <span>
@@ -177,46 +179,32 @@
   </div>
 </div>
 
-<!-- ===================== SERVICES ===================== -->
-<section class="services" id="services">
+<!-- ===================== PILLARS ===================== -->
+<section class="pillars" id="services">
   <div class="container">
     <div class="section-head center" data-reveal>
-      <span class="eyebrow">{{ services.eyebrow }}</span>
-      <h2>{{ services.heading }}</h2>
-      <p>{{ services.intro }}</p>
+      <span class="eyebrow">{{ pillars.eyebrow }}</span>
+      <h2>{{ pillars.heading }}</h2>
+      <p>{{ pillars.intro }}</p>
     </div>
-
-    {%- for g in services.groups %}
-    <div class="service-group{{ ' featured' if g.featured else '' }}">
-      <div class="service-group-head" data-reveal>
-        <h3>{{ g.label }}</h3>
-        {%- if g.note %}
-        <p>{{ g.note }}</p>
-        {%- endif %}
-      </div>
-      <div class="service-grid">
-        {%- for s in g["items"] %}
-        <article class="service-card" data-reveal>
-          <span class="service-icon">{{ icon(s.icon) }}</span>
-          <h4>{{ s.title }}</h4>
-          <p>{{ s.description }}</p>
-        </article>
-        {%- endfor %}
-      </div>
+    <div class="pillar-grid{{ ' pillar-grid-4' if pillars['items']|length == 4 else '' }}">
+      {%- for p in pillars["items"] %}
+      <a class="pillar-card" href="{{ p.href }}" data-reveal>
+        <span class="service-icon">{{ icon(p.icon) }}</span>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.description }}</p>
+        <span class="pillar-link">{{ p.link_label }} <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      {%- endfor %}
     </div>
-    {%- endfor %}
-
-    <div class="services-cta" data-reveal>
-      <a href="{{ services.cta.href }}" class="btn btn-outline">{{ services.cta.label }}</a>
-      {%- if services.explore %}
-      <div class="explore-links">
-        <span class="explore-label">{{ services.explore_label }}</span>
-        {%- for l in services.explore %}
-        <a href="{{ l.href }}">{{ l.label }}</a>
-        {%- endfor %}
-      </div>
-      {%- endif %}
+    {%- if services.explore %}
+    <div class="explore-links" data-reveal>
+      <span class="explore-label">{{ services.explore_label }}</span>
+      {%- for l in services.explore %}
+      <a href="{{ l.href }}">{{ l.label }}</a>
+      {%- endfor %}
     </div>
+    {%- endif %}
   </div>
 </section>
 
@@ -230,7 +218,6 @@
       <h2>{{ why.heading }}</h2>
       <p>{{ why.intro }}</p>
     </div>
-
     <div class="why-grid">
       {%- for w in why["items"] %}
       <div class="why-card" data-reveal>
@@ -251,7 +238,6 @@
       <h2>{{ process.heading }}</h2>
       <p>{{ process.intro }}</p>
     </div>
-
     <div class="process-steps">
       {%- for step in process.steps %}
       <div class="process-step" data-reveal>
@@ -264,8 +250,6 @@
   </div>
 </section>
 
-{{ spot.spotlight(spotlights[1], reverse=true) }}
-
 <!-- ===================== PLANS ===================== -->
 <section class="plans" id="plans">
   <div class="container">
@@ -274,7 +258,6 @@
       <h2>{{ plans.heading }}</h2>
       <p>{{ plans.intro }}</p>
     </div>
-
     <div class="plan-grid">
       {%- for p in plans["items"] %}
       <div class="plan-card{{ ' featured' if p.featured else '' }}" data-reveal>
@@ -286,9 +269,12 @@
           <li>{{ icon('check', stroke_width=2) }}{{ f }}</li>
           {%- endfor %}
         </ul>
-        <a href="#contact" class="btn {{ 'btn-primary' if p.featured else 'btn-outline' }} btn-block">{{ plans.cta_label }}</a>
+        <a href="contact.html" class="btn {{ 'btn-primary' if p.featured else 'btn-outline' }} btn-block">{{ plans.cta_label }}</a>
       </div>
       {%- endfor %}
+    </div>
+    <div class="center-cta" data-reveal>
+      <a href="plans.html" class="btn btn-outline">Compare plans in detail</a>
     </div>
   </div>
 </section>
@@ -300,7 +286,13 @@
       <div data-reveal>
         <span class="eyebrow">{{ areas_section.eyebrow }}</span>
         <h2>{{ areas_section.heading }}</h2>
-        <p style="color:var(--slate-soft);">{{ areas_section.intro }}</p>
+        <p class="muted">{{ areas_section.intro }}</p>
+        <div class="area-chips">
+          {%- for a in site_pages.areas["items"] %}
+          <a href="{{ a.href }}">{{ a.name }}</a>
+          {%- endfor %}
+        </div>
+        <a href="areas.html" class="btn btn-outline">See all areas</a>
       </div>
       <div class="areas-photo" data-reveal>
         <img src="{{ areas_section.image }}" alt="{{ areas_section.alt }}" loading="lazy" width="1400" height="640">
@@ -309,8 +301,6 @@
   </div>
 </section>
 
-{{ spot.spotlight(spotlights[2]) }}
-
 <!-- ===================== FAQ ===================== -->
 <section class="faq" id="faq">
   <div class="container">
@@ -318,7 +308,6 @@
       <span class="eyebrow">{{ faq.eyebrow }}</span>
       <h2>{{ faq.heading }}</h2>
     </div>
-
     <div class="faq-list" data-reveal>
       {%- for item in faq["items"] %}
       <div class="faq-item">
@@ -338,61 +327,9 @@
       <h2>{{ contact.heading }}</h2>
       <p>{{ contact.intro }}</p>
     </div>
-
     <div class="contact-layout">
-      <div data-reveal>
-        <div class="contact-info-list">
-          {%- for item in contact.info_items %}
-          <div class="contact-info-item">
-            <span class="service-icon">{{ icon(item.icon) }}</span>
-            {%- if item.href %}
-            <span><strong>{{ item.label }}</strong><a href="{{ item.href }}"{{ ' target="_blank" rel="noopener"' if item.href.startswith('http') else '' }}>{{ item.value }}</a></span>
-            {%- else %}
-            <span><strong>{{ item.label }}</strong><span>{{ item.value }}</span></span>
-            {%- endif %}
-          </div>
-          {%- endfor %}
-        </div>
-      </div>
-
-      <form class="contact-form" data-reveal aria-label="Contact form"
-            action="https://formsubmit.co/{{ business.email }}" method="POST">
-        <input type="hidden" name="_subject" value="New enquiry — {{ business.name }} website">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="{{ business.domain }}/?sent=true#contact">
-        <div class="form-row">
-          <div class="field">
-            <label for="fname">Full name</label>
-            <input type="text" id="fname" name="name" placeholder="Your name" required>
-          </div>
-          <div class="field">
-            <label for="femail">Email</label>
-            <input type="email" id="femail" name="email" placeholder="you@email.com" required>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="fphone">Phone / WhatsApp</label>
-            <input type="tel" id="fphone" name="phone" placeholder="+357 ...">
-          </div>
-          <div class="field">
-            <label for="farea">Property location</label>
-            <select id="farea" name="area">
-              <option value="">Select an area</option>
-              {%- for area in areas_list %}
-              <option>{{ area }}</option>
-              {%- endfor %}
-              <option>Other</option>
-            </select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="fmsg">How can we help?</label>
-          <textarea id="fmsg" name="message" placeholder="Tell us about your property and what you need..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
-        <p class="form-note" id="formSentNote">{{ contact.form_note }}</p>
-      </form>
+      <div data-reveal>{{ cf.contact_info() }}</div>
+      {{ cf.contact_form("?sent=true#contact") }}
     </div>
   </div>
 </section>

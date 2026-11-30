@@ -1,0 +1,36 @@
+{% macro meta(title, description, slug, keywords=None, og_type='website') %}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+{% if keywords %}<meta name="keywords" content="{{ keywords }}">{% endif %}
+<meta name="author" content="{{ business.legal_name }}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{ business.domain }}/{{ slug }}">
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:site_name" content="{{ business.legal_name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
+<meta property="og:url" content="{{ business.domain }}/{{ slug }}">
+<meta property="og:locale" content="{{ seo.og_locale }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
+<meta name="geo.region" content="{{ seo.geo_region }}">
+<meta name="geo.placename" content="{{ seo.geo_placename }}">
+{% endmacro %}
+
+{% macro breadcrumb_ld(name, slug) %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ business.domain }}/" },
+    { "@type": "ListItem", "position": 2, "name": "{{ name }}", "item": "{{ business.domain }}/{{ slug }}" }
+  ]
+}
+</script>
+{% endmacro %}

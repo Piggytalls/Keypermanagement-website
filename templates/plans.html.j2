@@ -1,0 +1,124 @@
+<!--
+  GENERATED FILE — do not hand-edit.
+  Source: content/site_content.yaml + templates/plans.html.j2
+  Rebuild with: python3 tools/build_site.py
+-->
+{% import "_page_meta.html.j2" as pm with context %}
+{% import "_page_hero.html.j2" as ph %}
+{% import "_contact_form.html.j2" as cf with context %}
+{% import "_spotlight.html.j2" as spot %}
+{% set p = site_pages.plans %}
+{% set subpage = true %}
+{% set active = "plans" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ pm.meta(p.title, p.description, "plans.html") }}
+{% include "_head-assets.html.j2" %}
+{{ pm.breadcrumb_ld("Care Plans", "plans.html") }}
+</head>
+<body>
+{% include "_header.html.j2" %}
+<main id="main">
+{{ ph.page_hero(p, "Care Plans") }}
+
+<section class="plans">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">{{ plans.eyebrow }}</span>
+      <h2>{{ plans.heading }}</h2>
+      <p>{{ plans.intro }}</p>
+    </div>
+    <div class="plan-grid">
+      {%- for pl in plans["items"] %}
+      <div class="plan-card{{ ' featured' if pl.featured else '' }}" data-reveal>
+        <span class="plan-tag">{{ pl.tag }}</span>
+        <h3>{{ pl.name }}</h3>
+        <p class="plan-desc">{{ pl.description }}</p>
+        <ul>
+          {%- for f in pl.features %}
+          <li>{{ icon('check', stroke_width=2) }}{{ f }}</li>
+          {%- endfor %}
+        </ul>
+        <a href="contact.html" class="btn {{ 'btn-primary' if pl.featured else 'btn-outline' }} btn-block">{{ plans.cta_label }}</a>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="compare">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">Side by side</span>
+      <h2>Compare what each plan includes</h2>
+    </div>
+    <div class="compare-wrap" data-reveal>
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th scope="col">What's included</th>
+            {%- for pl in plans["items"] %}
+            <th scope="col"{% if pl.featured %} class="is-featured"{% endif %}>{{ pl.name }}</th>
+            {%- endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {%- for row in p.compare %}
+          <tr>
+            <th scope="row">{{ row.feature }}</th>
+            {%- for has in row.plans %}
+            <td{% if plans["items"][loop.index0].featured %} class="is-featured"{% endif %}>{% if has %}<span class="tick" aria-label="Included">{{ icon('check', stroke_width=2) }}</span>{% else %}<span class="dash" aria-label="Not included">&ndash;</span>{% endif %}</td>
+            {%- endfor %}
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="one-off">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">Pay as you go</span>
+      <h2>{{ p.one_off_heading }}</h2>
+      <p>{{ p.one_off_intro }}</p>
+    </div>
+    <div class="pillar-grid">
+      {%- for o in p.one_off %}
+      <a class="pillar-card" href="{{ o.href }}" data-reveal>
+        <span class="service-icon">{{ icon(o.icon) }}</span>
+        <span class="price-tag">{{ o.price }}</span>
+        <h3>{{ o.title }}</h3>
+        <p>{{ o.description }}</p>
+        <span class="pillar-link">Learn more <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">{{ process.eyebrow }}</span>
+      <h2>{{ process.heading }}</h2>
+    </div>
+    <div class="process-steps">
+      {%- for step in process.steps %}
+      <div class="process-step" data-reveal>
+        <span class="step-num">{{ loop.index }}</span>
+        <h3>{{ step.title }}</h3>
+        <p>{{ step.description }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "_cta_band.html.j2" %}
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>

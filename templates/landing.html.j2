@@ -112,6 +112,7 @@
 <body>
 
 {% set subpage = true %}
+{% set active = "handover" if page.slug == "new-build-handover-inspection-paphos" else "" %}
 {% include "_header.html.j2" %}
 
 <main id="main">
@@ -128,7 +129,7 @@
     <h1>{{ page.h1 }}</h1>
     <p class="landing-lede">{{ page.lede }}</p>
     <div class="landing-actions">
-      <a href="index.html#contact" class="btn btn-primary">Get a Free Quote</a>
+      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
       <a href="tel:{{ business.phone_href }}" class="btn btn-outline">{{ icon('phone') }} {{ business.phone_display }}</a>
     </div>
   </div>
@@ -211,7 +212,7 @@
     <h2>Talk to someone local about your property</h2>
     <p>Tell us where it is and what it needs. We usually reply within one working day — and the quote is free.</p>
     <div class="landing-actions center">
-      <a href="index.html#contact" class="btn btn-primary">Get a Free Quote</a>
+      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
       <a href="https://wa.me/{{ business.whatsapp_number }}" class="btn btn-ghost" target="_blank" rel="noopener">{{ icon('whatsapp') }} WhatsApp Us</a>
     </div>
   </div>

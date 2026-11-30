@@ -1,0 +1,78 @@
+<!--
+  GENERATED FILE — do not hand-edit.
+  Source: content/site_content.yaml + templates/services.html.j2
+  Rebuild with: python3 tools/build_site.py
+-->
+{% import "_page_meta.html.j2" as pm with context %}
+{% import "_page_hero.html.j2" as ph %}
+{% import "_contact_form.html.j2" as cf with context %}
+{% import "_spotlight.html.j2" as spot %}
+{% set p = site_pages.services %}
+{% set subpage = true %}
+{% set active = "services" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ pm.meta(p.title, p.description, "services.html") }}
+{% include "_head-assets.html.j2" %}
+{{ pm.breadcrumb_ld("Services", "services.html") }}
+</head>
+<body>
+{% include "_header.html.j2" %}
+<main id="main">
+{{ ph.page_hero(p, "Services") }}
+
+<section class="services" id="care">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">{{ services.eyebrow }}</span>
+      <h2>{{ services.heading }}</h2>
+      <p>{{ services.intro }}</p>
+    </div>
+    {%- for g in services.groups %}
+    <div class="service-group{{ ' featured' if g.featured else '' }}"{% if g.featured %} id="repairs"{% endif %}>
+      <div class="service-group-head" data-reveal>
+        <h3>{{ g.label }}</h3>
+        {%- if g.note %}<p>{{ g.note }}</p>{%- endif %}
+      </div>
+      <div class="service-grid">
+        {%- for s in g["items"] %}
+        <article class="service-card" data-reveal>
+          <span class="service-icon">{{ icon(s.icon) }}</span>
+          <h4>{{ s.title }}</h4>
+          <p>{{ s.description }}</p>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+    {%- if services.explore %}
+    <div class="explore-links" data-reveal>
+      <span class="explore-label">{{ services.explore_label }}</span>
+      {%- for l in services.explore %}
+      <a href="{{ l.href }}">{{ l.label }}</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="handover-feature">
+  <div class="container handover-feature-inner" data-reveal>
+    <div>
+      <span class="eyebrow">New service</span>
+      <h2>Buying a new build? Get it checked before you take the keys.</h2>
+      <p>Our Handover Check is a room-by-room inspection with a photo report within 48 hours, a snag list for your developer and a re-check after repairs. Apartments from &euro;290, villas from &euro;450.</p>
+    </div>
+    <a href="new-build-handover-inspection-paphos.html" class="btn btn-primary">About the Handover Check</a>
+  </div>
+</section>
+
+{{ spot.spotlight(spotlights[1], reverse=true) }}
+{{ spot.spotlight(spotlights[2]) }}
+
+{% include "_cta_band.html.j2" %}
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>

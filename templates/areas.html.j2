@@ -1,0 +1,69 @@
+<!--
+  GENERATED FILE — do not hand-edit.
+  Source: content/site_content.yaml + templates/areas.html.j2
+  Rebuild with: python3 tools/build_site.py
+-->
+{% import "_page_meta.html.j2" as pm with context %}
+{% import "_page_hero.html.j2" as ph %}
+{% import "_contact_form.html.j2" as cf with context %}
+{% import "_spotlight.html.j2" as spot %}
+{% set p = site_pages.areas %}
+{% set subpage = true %}
+{% set active = "areas" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ pm.meta(p.title, p.description, "areas.html") }}
+{% include "_head-assets.html.j2" %}
+{{ pm.breadcrumb_ld("Areas", "areas.html") }}
+</head>
+<body>
+{% include "_header.html.j2" %}
+<main id="main">
+{{ ph.page_hero(p, "Areas") }}
+
+<section class="area-list">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">{{ areas_section.eyebrow }}</span>
+      <h2>{{ areas_section.heading }}</h2>
+      <p>{{ areas_section.intro }}</p>
+    </div>
+    <div class="area-grid">
+      {%- for a in p["items"] %}
+      <a class="area-card" href="{{ a.href }}" data-reveal>
+        <span class="area-pin">{{ icon('pin') }}</span>
+        <h3>{{ a.name }}</h3>
+        <p>{{ a.note }}</p>
+        <span class="pillar-link">{{ 'Read more' if a.href != 'contact.html' else 'Ask about this area' }} <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      {%- endfor %}
+    </div>
+    <p class="area-footnote" data-reveal>We also cover {{ areas_list | reject('in', ['Paphos','Peyia','Coral Bay','Tala','Kissonerga','Chlorakas','Emba']) | join(', ') }} and the villages in between. Not sure if we reach you? <a href="contact.html">Just ask.</a></p>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">{{ why.eyebrow }}</span>
+      <h2>{{ why.heading }}</h2>
+      <p>{{ why.intro }}</p>
+    </div>
+    <div class="why-grid">
+      {%- for w in why["items"] %}
+      <div class="why-card" data-reveal>
+        <span class="service-icon">{{ icon(w.icon) }}</span>
+        <h3>{{ w.title }}</h3>
+        <p>{{ w.description }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "_cta_band.html.j2" %}
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>
