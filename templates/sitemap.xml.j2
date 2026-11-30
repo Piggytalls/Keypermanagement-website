@@ -6,7 +6,7 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-{% for slug in ["services", "plans", "areas", "about", "contact"] %}
+{% for slug in ["services", "plans", "areas", "about", "contact", "guides"] %}
   <url>
     <loc>{{ business.domain }}/{{ slug }}.html</loc>
     <lastmod>{{ build_date }}</lastmod>
@@ -20,6 +20,14 @@
     <lastmod>{{ build_date }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+{% endfor %}
+{% for post in posts %}
+  <url>
+    <loc>{{ business.domain }}/{{ post.slug }}.html</loc>
+    <lastmod>{{ post.updated or post.date }}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
   </url>
 {% endfor %}
   <url>

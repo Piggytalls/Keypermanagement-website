@@ -1,0 +1,65 @@
+<!--
+  GENERATED FILE — do not hand-edit.
+  Source: content/blog_posts.yaml + templates/blog_index.html.j2
+  Rebuild with: python3 tools/build_site.py
+-->
+{% import "_page_meta.html.j2" as pm with context %}
+{% set subpage = true %}
+{% set active = "" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ pm.meta("Owner Guides: Looking After a Home in Paphos | Keyper", "Practical guides for owners of holiday homes and villas in Paphos: winter checklists, new-build handover, renting out and choosing a property manager.", "guides.html", keywords="Paphos property owner guide, holiday home Cyprus advice, villa owner tips Paphos") }}
+{% include "_head-assets.html.j2" %}
+{{ pm.breadcrumb_ld("Owner Guides", "guides.html") }}
+</head>
+<body>
+{% include "_header.html.j2" %}
+<main id="main">
+
+<section class="page-hero">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="assets/img/photos/paphos-harbour.jpg" alt="" width="1800" height="1000" fetchpriority="high">
+  </div>
+  <div class="container page-hero-inner">
+    <nav class="breadcrumb breadcrumb-light" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Owner Guides</span>
+    </nav>
+    <span class="eyebrow eyebrow-light">Owner Guides</span>
+    <h1>Practical advice for owning a home in Paphos</h1>
+    <p class="page-hero-lede">Short, practical guides for owners who live abroad: what to check, what to ask and what to watch out for.</p>
+  </div>
+</section>
+
+<section class="landing-related guide-index">
+  <div class="container">
+    <div class="related-grid">
+      {%- for post in posts %}
+      <a class="related-card" href="{{ post.slug }}.html" data-reveal>
+        <span class="eyebrow">{{ post.eyebrow }}</span>
+        <h3>{{ post.h1 }}</h3>
+        <p>{{ post.description }}</p>
+        <span class="guide-card-meta">{{ post.read_time }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="landing-cta">
+  <div class="container">
+    <h2>Rather we just looked after it?</h2>
+    <p>Keyper looks after homes across Paphos for owners who live abroad. Tell us about yours for a free quote.</p>
+    <div class="landing-actions center">
+      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+      <a href="plans.html" class="btn btn-ghost">See Care Plans</a>
+    </div>
+  </div>
+</section>
+
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>

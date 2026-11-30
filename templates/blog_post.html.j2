@@ -1,0 +1,135 @@
+<!--
+  GENERATED FILE — do not hand-edit.
+  Source: content/blog_posts.yaml + templates/blog_post.html.j2
+  Rebuild with: python3 tools/build_site.py
+-->
+{% import "_page_meta.html.j2" as pm with context %}
+{% import "_page_hero.html.j2" as ph %}
+{% set subpage = true %}
+{% set active = "" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ pm.meta(post.title, post.description, post.slug ~ ".html", keywords=post.keywords, og_type="article") }}
+{% include "_head-assets.html.j2" %}
+
+<!-- Structured data: the article, published by the business record on the
+     homepage (tied by @id so Google treats them as one entity). -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "{{ business.domain }}/{{ post.slug }}.html#article",
+  "headline": "{{ post.h1 }}",
+  "description": "{{ post.description }}",
+  "image": "{{ business.domain }}/{{ post.image }}",
+  "datePublished": "{{ post.date }}",
+  "dateModified": "{{ post.updated or post.date }}",
+  "mainEntityOfPage": "{{ business.domain }}/{{ post.slug }}.html",
+  "author": { "@type": "Organization", "name": "{{ business.legal_name }}", "url": "{{ business.domain }}/" },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "{{ business.domain }}/#business",
+    "name": "{{ business.legal_name }}",
+    "logo": { "@type": "ImageObject", "url": "{{ business.domain }}/assets/img/keyper-logo.png" }
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ business.domain }}/" },
+    { "@type": "ListItem", "position": 2, "name": "Owner Guides", "item": "{{ business.domain }}/guides.html" },
+    { "@type": "ListItem", "position": 3, "name": "{{ post.h1 }}", "item": "{{ business.domain }}/{{ post.slug }}.html" }
+  ]
+}
+</script>
+</head>
+<body>
+{% include "_header.html.j2" %}
+<main id="main">
+
+<section class="page-hero">
+  <div class="page-hero-media" aria-hidden="true">
+    <img src="{{ post.image }}" alt="" width="1800" height="1000" fetchpriority="high">
+  </div>
+  <div class="container page-hero-inner">
+    <nav class="breadcrumb breadcrumb-light" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="guides.html">Owner Guides</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{{ post.eyebrow.split('·')[-1].strip() }}</span>
+    </nav>
+    <span class="eyebrow eyebrow-light">{{ post.eyebrow }}</span>
+    <h1>{{ post.h1 }}</h1>
+    <p class="page-hero-lede">{{ post.lede }}</p>
+    <p class="guide-meta"><time datetime="{{ post.date }}">{{ post.date_display }}</time> · {{ post.read_time }} · By {{ business.legal_name }}</p>
+  </div>
+</section>
+
+<section class="landing-sections guide-body">
+  <div class="container landing-narrow">
+    {%- for s in post.sections %}
+    <article class="landing-block" data-reveal>
+      <h2>{{ s.heading }}</h2>
+      {%- for para in (s.body or []) %}
+      <p>{{ para }}</p>
+      {%- endfor %}
+      {%- if s.points %}
+      <ul class="landing-points">
+        {%- for pt in s.points %}
+        <li>{{ icon('check', stroke_width=2) }}{{ pt }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+
+    <aside class="guide-cta" data-reveal>
+      <h2>{{ post.service_cta.heading }}</h2>
+      <p>{{ post.service_cta.body }}</p>
+      <a href="{{ post.service_cta.href }}" class="btn btn-primary">{{ post.service_cta.label }}</a>
+    </aside>
+  </div>
+</section>
+
+{% if post.related %}
+<section class="landing-related">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow">More Owner Guides</span>
+      <h2>Keep reading</h2>
+    </div>
+    <div class="related-grid">
+      {%- for slug in post.related %}
+      {%- set rel = posts_by_slug[slug] %}
+      <a class="related-card" href="{{ rel.slug }}.html" data-reveal>
+        <span class="eyebrow">{{ rel.eyebrow }}</span>
+        <h3>{{ rel.h1 }}</h3>
+        <p>{{ rel.description }}</p>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="landing-cta">
+  <div class="container">
+    <h2>Talk to someone local about your property</h2>
+    <p>Tell us where it is and what it needs. We usually reply within one working day, and the quote is free.</p>
+    <div class="landing-actions center">
+      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+      <a href="https://wa.me/{{ business.whatsapp_number }}" class="btn btn-ghost" target="_blank" rel="noopener">{{ icon('whatsapp') }} WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+{% include "_footer.html.j2" %}
+</body>
+</html>
