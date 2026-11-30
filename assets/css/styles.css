@@ -1938,3 +1938,9 @@ section {
     gap: 18px;
   }
 }
+
+/* Four homepage pillars sit as a 2x2 grid so the cards keep a readable width */
+.pillar-grid-4 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 720px) {
+  .pillar-grid-4 { grid-template-columns: 1fr; }
+}
