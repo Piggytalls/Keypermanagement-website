@@ -68,13 +68,15 @@ seo:
   #   -> python3 tools/build_site.py -> commit + push -> click Verify
   google_site_verification: ""
 
+# Multi-page navigation. `key` matches the `active` variable each page
+# template sets, so the current page is highlighted in the menu.
 nav:
-  - {label: Services, href: "#services"}
-  - {label: How It Works, href: "#how-it-works"}
-  - {label: Plans, href: "#plans"}
-  - {label: Areas, href: "#areas"}
-  - {label: FAQ, href: "#faq"}
-  - {label: Contact, href: "#contact"}
+  - {key: services, label: Services, href: "services.html"}
+  - {key: plans, label: Care Plans, href: "plans.html"}
+  - {key: handover, label: Handover Check, href: "new-build-handover-inspection-paphos.html"}
+  - {key: areas, label: Areas, href: "areas.html"}
+  - {key: about, label: About, href: "about.html"}
+  - {key: contact, label: Contact, href: "contact.html"}
 
 hero:
   # The H1 carries the target search phrase, not the tagline — see the SEO
@@ -82,7 +84,7 @@ hero:
   eyebrow: "The Keeper of Your Paphos Home"
   heading: "Property Management in Paphos, Cyprus"
   lede: "Attentive, discreet property management for overseas owners across Paphos, Peyia, Coral Bay and beyond. Your villa, watched over like our own — inspected, maintained, repaired and renovated as needed, and always guest-ready, whether you're here or on the other side of the world."
-  primary_cta: {label: "Get a Free Quote", href: "#contact"}
+  primary_cta: {label: "Get a Free Quote", href: "contact.html"}
   secondary_cta: {label: "Call Keyper", href: "tel:+35797950559", icon: phone}
   trust_items:
     - {icon: shield-check, text: "Fully insured & vetted"}
@@ -109,7 +111,7 @@ services:
   eyebrow: "What We Do"
   heading: "Complete care for your Paphos property"
   intro: "From routine inspections to damp treatment and full room renovations, Keyper handles every detail of home ownership in Cyprus — with our own maintenance team in Paphos, ready to visit your property whenever something needs doing."
-  cta: {label: "Ask About a Service", href: "#contact"}
+  cta: {label: "Ask About a Service", href: "contact.html"}
   # Contextual links to the SEO landing pages, rendered as a row of pills
   # under the services CTA. Links from body content carry more weight than
   # footer links, so the money pages are listed here too.
@@ -117,6 +119,7 @@ services:
   explore:
     - {label: "Villa management in Paphos", href: "villa-management-paphos.html"}
     - {label: "Holiday home management", href: "holiday-home-management-paphos.html"}
+    - {label: "Rental management", href: "rental-management-paphos.html"}
     - {label: "Damp treatment & waterproofing", href: "damp-treatment-waterproofing-paphos.html"}
     - {label: "Renovations & upgrades", href: "renovations-paphos.html"}
     - {label: "New-build handover inspection", href: "new-build-handover-inspection-paphos.html"}
@@ -173,6 +176,19 @@ services:
           title: "Damp Treatment & Waterproofing"
           description: "We trace where the moisture is coming from, treat the affected walls and waterproof roofs, terraces and balconies so it stays gone."
 
+    - label: "Letting It"
+      note: "Long-term tenancies and holiday lets, run for you from Paphos — rent, guests, paperwork and upkeep."
+      items:
+        - icon: key
+          title: "Holiday Let Management"
+          description: "Listings, pricing and calendar on platforms such as Airbnb and Booking.com, guest messages and monthly owner statements."
+        - icon: report-check
+          title: "Long-Term Rental Management"
+          description: "Rent collection, tenant support, repairs and periodic inspections, with a monthly statement to you."
+        - icon: clean
+          title: "Check-ins, Check-outs & Changeovers"
+          description: "Guest arrivals, tenancy check-in and check-out inventories, turnover cleaning and getting the property ready for the next stay."
+
     - label: "Always On Hand"
       note: "A local team you can actually reach — whether it's a burst pipe at midnight or guests arriving on Friday."
       items:
@@ -198,7 +214,7 @@ spotlights:
       - "Full interior & exterior walkthrough"
       - "Photo report sent the same day"
       - "Weekly, fortnightly or monthly visits"
-    cta: {label: "See all care plans", href: "#plans"}
+    cta: {label: "See all care plans", href: "plans.html"}
   - eyebrow: "Pool & Garden"
     heading: "Guest-ready water, all year round"
     body: "Chemical balance, filters and a tidy garden — checked on every visit so your pool and grounds look the way they did the day you moved in, no matter the season."
@@ -208,7 +224,7 @@ spotlights:
       - "Chemical testing & balancing"
       - "Filter & pump checks"
       - "Seasonal garden upkeep"
-    cta: {label: "Compare care plans", href: "#plans"}
+    cta: {label: "Compare care plans", href: "plans.html"}
   - eyebrow: "Cleaning & Turnovers"
     heading: "Fresh linen, every arrival"
     body: "Between your visits and your guests', we handle the full turnover — cleaning, fresh linens and a welcome pack ready on the counter, so every arrival feels like the first."
@@ -218,7 +234,7 @@ spotlights:
       - "Full clean between every stay"
       - "Fresh linens & towels"
       - "Welcome pack on request"
-    cta: {label: "Ask about turnovers", href: "#contact"}
+    cta: {label: "Ask about turnovers", href: "contact.html"}
 
 why:
   eyebrow: "Why Keyper"
@@ -313,6 +329,8 @@ faq:
       answer: "Our maintenance team is based in Paphos and covers the whole district, so for most requests we can be at your property the same day or the next. Urgent issues like leaks or storm damage are attended to straight away."
     - question: "Do you handle emergencies outside office hours?"
       answer: "Yes, our Premium plan includes 24/7 emergency response so issues like leaks, alarms or storm damage are dealt with immediately, not left until the next working day."
+    - question: "Do you manage long-term and holiday rentals?"
+      answer: "Yes. For holiday lets we can run listings, bookings, guest messages, check-ins and changeovers. For long-term rentals we collect the rent, look after the tenant, handle repairs and inspections, and manage check-in and check-out. Finding new tenants is done by a licensed estate agent, and we take over from the day the tenancy starts."
     - question: "Which areas of Paphos do you cover?"
       answer: "We cover Paphos town and the wider district including Peyia, Coral Bay, Tala, Polis Chrysochous, Kissonerga, Chlorakas and Emba."
     - question: "How much does property management cost in Paphos?"
@@ -356,22 +374,156 @@ footer:
   columns:
     - heading: Services
       links:
+        - {label: "All Services", href: "services.html"}
         - {label: "Villa Management", href: "villa-management-paphos.html"}
         - {label: "Holiday Home Management", href: "holiday-home-management-paphos.html"}
+        - {label: "Rental Management", href: "rental-management-paphos.html"}
         - {label: "Damp & Waterproofing", href: "damp-treatment-waterproofing-paphos.html"}
         - {label: "Renovations & Upgrades", href: "renovations-paphos.html"}
-        - {label: "All Services", href: "#services"}
+        - {label: "Handover Inspection", href: "new-build-handover-inspection-paphos.html"}
     - heading: Areas We Cover
       links:
+        - {label: "All Areas", href: "areas.html"}
         - {label: Peyia, href: "property-management-peyia.html"}
         - {label: "Coral Bay", href: "property-management-coral-bay.html"}
         - {label: Tala, href: "property-management-tala.html"}
         - {label: "Chlorakas & Kissonerga", href: "property-management-chlorakas.html"}
     - heading: Company
       links:
-        - {label: "How It Works", href: "#how-it-works"}
-        - {label: Plans, href: "#plans"}
-        - {label: FAQ, href: "#faq"}
-        - {label: Contact, href: "#contact"}
+        - {label: "About Keyper", href: "about.html"}
+        - {label: "Care Plans", href: "plans.html"}
+        - {label: "Contact", href: "contact.html"}
         - {label: "Privacy Policy", href: "privacy.html"}
         - {label: "Terms of Service", href: "terms.html"}
+
+# ==========================================================================
+# Multi-page site: hero photo, homepage pillars and the content of the
+# top-level pages (services, plans, areas, about, contact). Each page has
+# its own template in templates/ and is listed in tools/build_site.py.
+# Photos marked "Unsplash" are free stock images under the Unsplash
+# License; replace with real Keyper photos when available.
+# ==========================================================================
+
+hero_image:
+  src: "assets/img/photos/hero-villa.jpg"
+  alt: "White villa with a private pool, surrounded by mature trees"
+
+pillars:
+  eyebrow: "What We Do"
+  heading: "How we look after your Paphos home"
+  intro: "Most owners start with one of these and add the rest as they need them. Whatever you choose, it is one local team and one point of contact."
+  items:
+    - icon: key
+      title: "Property Care"
+      description: "Inspections, key holding, cleaning, pool and garden care and owner reports, on a schedule that fits how often you visit."
+      href: "services.html#care"
+      link_label: "Explore property care"
+    - icon: wrench
+      title: "Repairs & Renovations"
+      description: "Our own maintenance team handles repairs, damp treatment, waterproofing and renovations, quoted before we start."
+      href: "services.html#repairs"
+      link_label: "Explore repairs"
+    - icon: clean
+      title: "Rental Management"
+      description: "Holiday lets and long-term tenancies run for you: bookings, guests, rent collection, check-ins and upkeep."
+      href: "rental-management-paphos.html"
+      link_label: "Explore rental management"
+    - icon: report-check
+      title: "Handover Check"
+      description: "Buying a new build? We inspect it room by room before you accept the keys, and give you a snag list for the developer."
+      href: "new-build-handover-inspection-paphos.html"
+      link_label: "About the Handover Check"
+
+cta_band:
+  heading: "Talk to someone local about your property"
+  body: "Tell us where it is and what it needs. We usually reply within one working day, and the quote is free."
+
+site_pages:
+  services:
+    title: "Property Services in Paphos | Care, Repairs & Renovations | Keyper"
+    description: "Every Keyper service in one place: inspections, key holding, cleaning, pool and garden care, repairs, damp treatment, renovations and 24/7 support in Paphos."
+    eyebrow: "Our Services"
+    h1: "Everything your Paphos property needs"
+    lede: "Routine care, repairs and the projects you have been putting off, handled by one local team that already knows your home."
+    image: "assets/img/photos/pool-garden.jpg"
+    alt: "Private villa pool at golden hour, surrounded by olive trees and lavender"
+  plans:
+    title: "Care Plans for Overseas Owners in Paphos | Keyper"
+    description: "Compare Keyper's Watch & Report, Full Care and White Glove plans for Paphos homes, plus one-off services such as the new-build Handover Check."
+    eyebrow: "Care Plans"
+    h1: "Care plans built around how you use your home"
+    lede: "Start with reassurance, add hands-on care, or hand over everything. Every plan is tailored to your property and priced after a free consultation."
+    image: "assets/img/photos/inspections-villa.jpg"
+    alt: "Whitewashed Cypriot villa exterior at golden hour, surrounded by olive trees"
+    compare:
+      - {feature: "Regular property inspections", plans: [true, true, true]}
+      - {feature: "Secure key holding", plans: [true, true, true]}
+      - {feature: "Mail & post collection", plans: [true, true, true]}
+      - {feature: "Photo report after every visit", plans: [true, true, true]}
+      - {feature: "Cleaning & changeovers", plans: [false, true, true]}
+      - {feature: "Pool & garden maintenance", plans: [false, true, true]}
+      - {feature: "Air conditioning servicing", plans: [false, true, true]}
+      - {feature: "Guest welcome packs & prep", plans: [false, false, true]}
+      - {feature: "Priority 24/7 emergency response", plans: [false, false, true]}
+      - {feature: "Dedicated property manager", plans: [false, false, true]}
+    one_off_heading: "One-off services"
+    one_off_intro: "Not ready for a plan? These can be booked on their own."
+    one_off:
+      - icon: report-check
+        title: "Handover Check"
+        price: "From \u20ac290"
+        description: "Independent room-by-room inspection of a new build before you accept the keys, with a photo report and snag list."
+        href: "new-build-handover-inspection-paphos.html"
+      - icon: wrench
+        title: "Repairs & Renovations"
+        price: "Free quote"
+        description: "Plumbing, electrics, tiling, painting through to full bathroom and kitchen renovations, quoted before we start."
+        href: "renovations-paphos.html"
+      - icon: droplet
+        title: "Damp Treatment"
+        price: "Free quote"
+        description: "We trace the source, treat the walls and waterproof roofs, terraces and balconies so it stays gone."
+        href: "damp-treatment-waterproofing-paphos.html"
+  areas:
+    title: "Areas We Cover in Paphos District | Keyper Property Management"
+    description: "Keyper looks after homes across Paphos district: Paphos town, Peyia, Coral Bay, Tala, Kissonerga, Chlorakas, Emba and Polis Chrysochous."
+    eyebrow: "Where We Work"
+    h1: "Covering the whole of Paphos district"
+    lede: "Our team is based in Paphos and out across the district every day, so most properties can be visited the same day or the next."
+    image: "assets/img/photos/paphos-harbour.jpg"
+    alt: "Paphos Harbour at golden hour, with the medieval castle and lighthouse"
+    items:
+      - {name: "Peyia", note: "Hillside villas exposed to wind and winter rain.", href: "property-management-peyia.html"}
+      - {name: "Coral Bay", note: "Busy holiday lets that need turnovers all season.", href: "property-management-coral-bay.html"}
+      - {name: "Tala", note: "Pools, gardens and hilltop homes above Paphos.", href: "property-management-tala.html"}
+      - {name: "Chlorakas & Kissonerga", note: "Coastal apartments and villas close to the sea.", href: "property-management-chlorakas.html"}
+      - {name: "Paphos town & Kato Paphos", note: "Apartments and townhouses near the harbour and centre.", href: "contact.html"}
+      - {name: "Emba & Yeroskipou", note: "Family homes and new developments just outside town.", href: "contact.html"}
+  about:
+    title: "About Keyper | Local Property Management Team in Paphos"
+    description: "Keyper is a Paphos-based property management company with its own maintenance team, looking after homes for owners who live abroad."
+    eyebrow: "About Keyper"
+    h1: "The keeper of your Paphos home"
+    lede: "We are a Paphos-based team that looks after homes for owners who live somewhere else, the way we would want our own home looked after."
+    image: "assets/img/photos/about-keys.jpg"
+    alt: "A hand holding a set of house keys near an open front door"
+    story_heading: "Why Keyper exists"
+    story:
+      - "Owning a home in Paphos is wonderful until something goes wrong and you are two thousand miles away. Most owners we meet have been let down before: visits that did not happen, repairs that cost more than quoted, or simply nobody answering the phone."
+      - "Keyper was set up to fix that. One local company that holds your keys, visits when it says it will, shows you what it found with photographs, and has its own team to fix things instead of passing the job on."
+    led_by: "Keyper is led by Managing Director Pigasios Spyrou and operated by CP KEYPER LTD, registered in Cyprus."
+    promises_heading: "What you can expect from us"
+    promises:
+      - "A real person who answers, on the phone, WhatsApp or email"
+      - "A photo report after every visit, the same day"
+      - "Written quotes before any work starts"
+      - "Your keys held securely and used only for agreed visits"
+      - "Our own maintenance team, not a list of subcontractors"
+  contact:
+    title: "Contact Keyper | Property Management Paphos | Free Quote"
+    description: "Call, WhatsApp or email Keyper for a free quote on property care, repairs or a new-build Handover Check anywhere in Paphos district."
+    eyebrow: "Contact"
+    h1: "Get a free quote"
+    lede: "Tell us about your property and what you need. We usually reply within one working day."
+    image: "assets/img/photos/hero-villa.jpg"
+    alt: "White villa with a private pool, surrounded by mature trees"

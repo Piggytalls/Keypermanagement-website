@@ -219,7 +219,7 @@ pages:
     service_type: "Holiday Home Management"
     title: "Holiday Home Management in Paphos, Cyprus | Keyper"
     description: "Holiday home management in Paphos for overseas owners and short-let hosts. Guest changeovers, cleaning, linens, welcome packs and 24/7 response."
-    keywords: "holiday home management Paphos, short let management Cyprus, changeover cleaning Paphos, Airbnb management Paphos"
+    keywords: "holiday home management Paphos, short let management Cyprus, Airbnb management Paphos, holiday rental management Paphos, changeover cleaning Paphos"
     eyebrow: "Holiday Homes & Short Lets"
     h1: "Holiday Home Management in Paphos"
     lede: "Your guests judge the property in the first ten minutes. Keyper makes sure those ten minutes go well, every single arrival."
@@ -236,6 +236,8 @@ pages:
           - "Beds made, bathrooms restocked, kitchen reset"
           - "A/C, hot water and pool confirmed working before arrival"
           - "Photographs of the finished property, filed against the date"
+      - heading: "Listings, bookings and guest messages"
+        body: "If you'd rather not run the letting yourself, we can take it on: setting up or improving your listings, keeping the calendar and pricing up to date across platforms, answering guest questions before and during the stay, and sending you a clear monthly statement. We can also help you with the registration and paperwork needed to let a property short-term in Cyprus."
       - heading: "Welcome packs and arrival preparation"
         body: "Guests who've landed late after a long flight remember whether there was cold water, coffee and milk waiting. We can put together a welcome pack, stock the basics and have the place cool and lit for a late arrival — a small cost that shows up in reviews out of all proportion."
       - heading: "Someone to call, and someone to fix it"
@@ -244,14 +246,14 @@ pages:
         body: "Short-let properties age faster than private ones. We track the wear — mattresses, grout, sealant, paintwork, pool plant, garden furniture — and flag what's worth replacing before it starts costing you bookings, ideally scheduling it into the quiet months."
     faq:
       - question: "Do you handle bookings and guest payments?"
-        answer: "No. We manage the property, not the letting — cleaning, changeovers, preparation, maintenance and on-the-ground guest support. Bookings, pricing and payments stay with you or your letting agent, and we fit around whichever platform you use."
+        answer: "Yes, if you'd like us to. We can run the letting end to end: your listings on platforms such as Airbnb and Booking.com, pricing and calendar, guest messages, check-ins and a monthly statement of income and costs. If you'd rather keep bookings yourself, we simply fit around your calendar and look after the property side."
       - question: "Can you work to our booking calendar?"
         answer: "Yes, and the more notice we have the better. Sharing your calendar lets us schedule changeovers, laundry and staff properly through the busy months instead of reacting to each departure."
       - question: "What happens between seasons?"
         answer: "That's when the maintenance, deep cleaning, repairs and any renovation work should happen. A property that's been serviced over winter starts the season looking new instead of tired, and it's far cheaper than doing the same work between bookings."
       - question: "Do you provide linens or do we?"
         answer: "Either. Most owners keep several sets on site and we launder and rotate them; we can also arrange linen supply if you'd rather not hold stock. Whichever it is, we make sure a changeover never runs short."
-    related: [property-management-coral-bay, villa-management-paphos, property-management-chlorakas]
+    related: [rental-management-paphos, property-management-coral-bay, villa-management-paphos]
 
   - slug: damp-treatment-waterproofing-paphos
     kind: service
@@ -375,3 +377,43 @@ pages:
       - question: "What happens after handover?"
         answer: "That's up to you. Many owners ask us to keep the keys and look after the property from the first day, so the new home is never left empty and unchecked."
     related: [damp-treatment-waterproofing-paphos, renovations-paphos, villa-management-paphos]
+
+  - slug: rental-management-paphos
+    kind: service
+    area: Paphos
+    service_type: "Rental Management"
+    title: "Rental Management in Paphos | Long & Short-Term Lets | Keyper"
+    description: "Rental management in Paphos for owners abroad: rent collection, tenant support, inspections and end-of-tenancy work, plus full holiday-let management."
+    keywords: "rental management Paphos, long term rental management Cyprus, rent collection Paphos, tenant management Paphos, letting management Paphos"
+    eyebrow: "Long & Short-Term Rentals"
+    h1: "Rental Management in Paphos"
+    lede: "Whether your property is let for a year or a week at a time, we look after the tenants, the guests and the building, and send you the money and the paperwork."
+    intro_heading: "Letting from abroad works when someone local owns the detail"
+    intro_body:
+      - "A rented property earns its keep only when the rent arrives on time, problems are fixed quickly and the place is still in good condition when the tenancy ends. From another country, each of those depends on having a reliable person in Paphos who picks up the phone."
+      - "Keyper is that person. We manage long-term tenancies and holiday lets for owners who live elsewhere, with our own maintenance team behind us, so a leaking tap or a broken air conditioner is dealt with instead of becoming a dispute."
+    sections:
+      - heading: "Long-term rentals: the tenancy, handled"
+        body: "Once a tenant is in, we take over the day-to-day so you don't have to."
+        points:
+          - "Rent collected each month, with arrears followed up promptly"
+          - "A monthly statement of rent received and any costs"
+          - "One point of contact for your tenant, day to day"
+          - "Repairs handled by our own team, approved by you above an agreed limit"
+          - "Periodic inspections with photographs, so you know how the home is kept"
+      - heading: "Check-in, check-out and the end of a tenancy"
+        body: "We record the condition of the property with a dated photo inventory at check-in and repeat it at check-out, so any deposit question is settled on evidence rather than memory. Then we clean, repair and refresh the property so it is ready for the next tenant without weeks of empty time."
+      - heading: "Short-term lets: from listing to changeover"
+        body: "For holiday lets we can run everything: listings on platforms such as Airbnb and Booking.com, pricing and calendar, guest messages, check-ins, changeover cleaning and linens, and a monthly owner statement. Our holiday home management page explains the guest side in more detail."
+      - heading: "Finding a tenant"
+        body: "We don't advertise properties or find tenants ourselves. If you need a new tenant, a licensed estate agent of your choice handles that part, and we take over from the day the tenancy starts, so you keep the same local team year after year."
+    faq:
+      - question: "Do you manage both long-term and holiday rentals?"
+        answer: "Yes. Long-term tenancies and short-term holiday lets need different routines, and we run both. Many owners also switch between them, for example letting long-term in winter and to holiday guests in summer."
+      - question: "How do I receive the rent?"
+        answer: "You receive a clear monthly statement showing rent received and any costs, and the payments are passed on to you as agreed in your management contract."
+      - question: "Who approves repairs?"
+        answer: "You do. We agree a limit with you at the start: small urgent repairs below it are handled straight away, anything above it is quoted and waits for your approval."
+      - question: "How much does rental management cost?"
+        answer: "It depends on the type of letting, the size of the property and the services you need. Tell us about your property and we'll send a free, no-obligation quote."
+    related: [holiday-home-management-paphos, villa-management-paphos, property-management-coral-bay]
