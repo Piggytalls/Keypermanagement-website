@@ -1944,3 +1944,26 @@ section {
 @media (max-width: 720px) {
   .pillar-grid-4 { grid-template-columns: 1fr; }
 }
+
+/* ===================== OWNER GUIDES (blog) ===================== */
+.guide-meta {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+.guide-cta {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: var(--chalk);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+}
+.guide-cta h2 { margin-top: 0; font-size: 1.4rem; }
+.guide-cta p { margin-bottom: 1.25rem; }
+.guide-index { padding-top: 4rem; }
+.guide-card-meta {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
