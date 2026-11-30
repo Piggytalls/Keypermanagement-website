@@ -117,6 +117,22 @@ file (structure), then rerun this script.
 pip install -r requirements.txt   # Jinja2, PyYAML, Pillow
 ```
 
+## Site structure (multi-page, Nov 2026)
+The site is no longer a single page. Top-level pages each have their own
+template and content block under `site_pages` in `content/site_content.yaml`:
+`services.html`, `plans.html`, `areas.html`, `about.html`, `contact.html`
+(templates `<name>.html.j2`, registered in the `targets` dict in
+`tools/build_site.py` and listed in `templates/sitemap.xml.j2`). Shared
+pieces live in partials: `_page_meta.html.j2` (meta tags + breadcrumb
+schema), `_page_hero.html.j2` (photo hero on inner pages),
+`_contact_form.html.j2` (form + contact details, used on the homepage and
+contact page), `_cta_band.html.j2`. Import macros `with context` or they
+cannot see the YAML data. Navigation items carry a `key`; each template sets
+`active` to highlight the current page. The menu collapses to the toggle
+below 1080px because six items no longer fit beside the phone and CTA.
+`hero-villa.jpg` and `about-keys.jpg` are Unsplash stock photos (Unsplash
+License) — replace them with real Keyper photography when available.
+
 ## Standard operating procedure
 
 **To change site text, contact info, services, plans, FAQ, or SEO copy:**
