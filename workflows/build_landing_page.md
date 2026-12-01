@@ -404,3 +404,15 @@ What the repo does control, and the rules that keep it working:
   ChatGPT search.
 - Google Search Console: domain property sc-domain:keypermanagement.com.
   Sitemap `sitemap.xml` submitted 1 Dec 2026.
+
+## German pages (Deutsch) and Bing (added Dec 2026)
+
+- German pages live in `content/pages_de.yaml` and render through `templates/landing.html.j2` with `lang: de`. The file's `ui:` block holds the German interface strings (breadcrumb, buttons, FAQ/related headings, CTA, language note).
+- Each German page names its English twin in `en_slug` (empty = homepage). The build turns that into `de_alternates`, and `pm.hreflang(...)` in `_page_meta.html.j2` writes `hreflang="en"`, `hreflang="de"` and `x-default` (English) on BOTH pages. English pages with a twin also show a small "Diese Seite auf Deutsch" link; German pages show "English version".
+- Current pairs: index ↔ immobilienbetreuung-paphos, holiday-home-management-paphos ↔ ferienhaus-verwaltung-paphos, renovations-paphos ↔ renovierung-paphos, new-build-handover-inspection-paphos ↔ neubau-abnahme-paphos.
+- Keep facts identical to the English page. Don't claim German-speaking staff: the team works in English, and the language note says owners are welcome to write in German.
+- German `related` must point only at other German pages. The footer "Deutsch" link (Company column) points to immobilienbetreuung-paphos.html so no German page is orphaned.
+- German pages are added to sitemap.xml and llms.txt automatically. `tools/check_seo.py` only checks `landing_pages.yaml`; check German word counts by hand (aim for 400+).
+- To add a language later, copy this pattern (new YAML file, `lang`, `ui`, alternates map) rather than hard-coding strings in the template.
+- Bing Webmaster Tools: connected on 1 Dec 2026 by importing from Google Search Console (Google sign-in, read-only access). Sitemap submitted there. Bing's index also feeds ChatGPT search and Copilot, so after publishing new pages ping IndexNow (GET `https://api.indexnow.org/indexnow?url=<url>&key=<key>` with `mode: 'no-cors'` from a page on the site; a JSON POST from the browser fails CORS).
+- Publishing a footer change touches every HTML page: upload in batches of 6 or fewer, and after a commit wait before navigating, or the next upload page can bounce to the repo root.
