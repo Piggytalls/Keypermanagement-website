@@ -1,0 +1,39 @@
+# {{ business.legal_name }}
+
+> {{ seo.description }} Based in Paphos, Cyprus, with its own maintenance team. Operated by CP KEYPER LTD.
+
+Keyper looks after villas, apartments and holiday homes in Paphos district for owners who live abroad: regular inspections with a photo report after every visit, key holding, cleaning and guest changeovers, pool and garden care, repairs and renovations, damp treatment and waterproofing, holiday-let and long-term rental management, and independent new-build handover (snagging) inspections. Quotes are free.
+
+- Phone / WhatsApp: {{ business.phone_display }}
+- Email: {{ business.email }}
+- Website: {{ business.domain }}/
+- Area: Paphos town, Peyia, Coral Bay, Tala, Kissonerga, Chlorakas, Emba and the wider Paphos district
+- Hours: {% for h in business.opening_hours %}{{ h.days[0][:3] }}{% if h.days|length > 1 %}–{{ h.days[-1][:3] }}{% endif %} {{ h.opens }}–{{ h.closes }}{{ ", " if not loop.last }}{% endfor %}; Sunday closed; emergency response for clients
+- Languages: {{ business.languages | join(", ") }}
+
+## Services
+
+- [All services]({{ business.domain }}/services.html): every service in one place
+- [Care plans]({{ business.domain }}/plans.html): Watch & Report, Full Care and White Glove plans for overseas owners
+{% for page in landing_pages if page.kind != 'area' %}
+- [{{ page.h1 }}]({{ business.domain }}/{{ page.slug }}.html): {{ page.description }}
+{% endfor %}
+
+## Areas
+
+- [All areas covered]({{ business.domain }}/areas.html)
+{% for page in landing_pages if page.kind == 'area' %}
+- [{{ page.h1 }}]({{ business.domain }}/{{ page.slug }}.html): {{ page.description }}
+{% endfor %}
+
+## Owner guides
+
+{% for post in posts %}
+- [{{ post.h1 }}]({{ business.domain }}/{{ post.slug }}.html): {{ post.description }}
+{% endfor %}
+
+## Company
+
+- [About Keyper]({{ business.domain }}/about.html)
+- [Contact and free quote]({{ business.domain }}/contact.html)
+- [Google Business Profile]({{ business.google_maps_url }})

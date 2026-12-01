@@ -102,8 +102,23 @@
     { "@type": "{{ 'City' if area == business.address_locality else 'Place' }}", "name": "{{ area }}" }{{ "," if not loop.last }}
 {%- endfor %}
   ],
+  "openingHoursSpecification": [
+{%- for h in business.opening_hours %}
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [{% for d in h.days %}"https://schema.org/{{ d }}"{{ "," if not loop.last }}{% endfor %}],
+      "opens": "{{ h.opens }}",
+      "closes": "{{ h.closes }}"
+    }{{ "," if not loop.last }}
+{%- endfor %}
+  ],
+  "knowsLanguage": [{% for l in business.languages %}"{{ l }}"{{ ", " if not loop.last }}{% endfor %}],
   "sameAs": [
-{%- for s in footer.social %}
+    "{{ business.google_maps_url }}",
+{%- for u in business.other_profiles %}
+    "{{ u }}",
+{%- endfor %}
+{%- for s in footer.social if not s.href.startswith('https://wa.me') %}
     "{{ s.href }}"{{ "," if not loop.last }}
 {%- endfor %}
   ]
