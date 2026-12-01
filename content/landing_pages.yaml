@@ -417,3 +417,132 @@ pages:
       - question: "How much does rental management cost?"
         answer: "It depends on the type of letting, the size of the property and the services you need. Tell us about your property and we'll send a free, no-obligation quote."
     related: [holiday-home-management-paphos, villa-management-paphos, property-management-coral-bay]
+
+  # ------------------------------------------------- trades (added Dec 2026)
+  # Plumbing, electrical and handyman pages. Each leads with a different
+  # real concern (empty-house leaks, trips after rain, the small-jobs list)
+  # so they don't collide with each other or with villa/damp pages.
+  # Electrical copy stays general on purpose: no licensing or certificate
+  # claims unless the owner confirms them.
+  - slug: plumber-paphos
+    kind: service
+    area: Paphos
+    service_type: "Plumbing Repairs"
+    title: "Plumber in Paphos, Cyprus | Leaks, Drains & Water Heaters | Keyper"
+    description: "Plumbing repairs in Paphos by Keyper's own team: leaks, dripping taps, blocked drains, solar water heaters, pressure pumps and water tanks. Free quotes."
+    keywords: "plumber Paphos, plumbing repairs Paphos, emergency plumber Paphos, leak repair Cyprus, solar water heater repair Paphos, blocked drain Paphos"
+    eyebrow: "Plumbing"
+    h1: "Plumbing Repairs in Paphos"
+    lede: "A dripping tap is a nuisance when you live in the house. In a house that stands empty for months, a slow leak is how ceilings, floors and kitchen units get ruined."
+    intro_heading: "Why water is the problem that costs most"
+    intro_body:
+      - "Most of the expensive call-outs we see in Paphos start small: a weeping joint under a sink, a toilet that runs on, a flexible hose that perishes in the heat, a solar cylinder on the roof that starts to drip. Nobody notices for weeks, and by the time they do the water has found its way into plaster, tiles and cupboards."
+      - "Keyper's own maintenance team in Paphos handles plumbing repairs across the district. For most requests we can be at the property the same day or the next, and an active leak is attended to straight away."
+    sections:
+      - heading: "Plumbing work we handle"
+        body: "Everyday repairs in villas, townhouses and apartments, with the problem found and fixed rather than patched over."
+        points:
+          - "Leaks under sinks, behind toilets and at taps, hoses and valves"
+          - "Dripping or loose taps, mixers and shower fittings"
+          - "Running or slow-filling toilets and cisterns"
+          - "Blocked sinks, showers and drains"
+          - "Solar water heaters, cylinders and immersion elements"
+          - "Pressure pumps, water tanks and low water pressure"
+      - heading: "Cyprus plumbing has its own quirks"
+        body: "Rooftop solar cylinders, water storage tanks, pressure pumps and hard water that scales up taps and heating elements are all part of the picture here. Hot summers dry out seals and perish rubber hoses, and the first heavy winter rain finds every blocked gully and downpipe. We know where to look because we look at the same systems every week."
+      - heading: "Quoted first, photographed after"
+        body: "Small urgent repairs are fixed on the spot. Anything bigger gets a written quote before work starts, and you receive photographs of the finished job, so you can see what was wrong and what was done even if you're in another country."
+      - heading: "Leaving the house empty?"
+        body: "We can turn off the water supply and drain down where it makes sense, check for drips and damp on every visit, and run taps and flush toilets so traps don't dry out and smell. It's the cheapest plumbing work there is, because it stops the expensive kind."
+    faq:
+      - question: "Do you handle emergency leaks?"
+        answer: "Yes. Leaks and water damage are treated as urgent and attended to straight away. If you're abroad, we can also isolate the water first and then quote for the repair."
+      - question: "Can you repair solar water heaters?"
+        answer: "Yes. We deal with leaking cylinders, failed immersion elements and connections on rooftop solar water heaters, and tell you plainly when a unit is past repair and worth replacing."
+      - question: "Do I need to be there for the repair?"
+        answer: "No. Most of our clients live abroad. We hold keys or collect them, carry out the repair and send you photographs when it's done."
+      - question: "How much does a plumbing repair cost?"
+        answer: "It depends on the job. Small urgent fixes are handled on the spot; anything larger is quoted in writing before we start. Contact us for a free quote."
+    related: [electrician-paphos, handyman-paphos, damp-treatment-waterproofing-paphos]
+
+  - slug: electrician-paphos
+    kind: service
+    area: Paphos
+    service_type: "Electrical Repairs"
+    title: "Electrical Repairs in Paphos, Cyprus | Faults & Fittings | Keyper"
+    description: "Electrical repairs and fault-finding in Paphos: tripping power, dead sockets, lights, outdoor and pool electrics, water heater and A/C power faults. Free quotes."
+    keywords: "electrician Paphos, electrical repairs Paphos, power keeps tripping Cyprus, electrical fault finding Paphos, outdoor lighting repair Paphos"
+    eyebrow: "Electrical Repairs"
+    h1: "Electrical Repairs in Paphos"
+    lede: "When the power keeps tripping, a socket goes dead or the garden lights stop working, you need someone who can find the fault, not just reset the switch."
+    intro_heading: "Finding the fault is most of the job"
+    intro_body:
+      - "Many electrical problems in Paphos homes show up the same way: the main switch trips and won't stay on. The cause can be a damp outdoor socket after the first rain, a failing water heater element, an old appliance, or a garden light that has filled with water. Resetting the switch only hides it until next time."
+      - "Our own maintenance team in Paphos handles electrical repairs and fault-finding as part of looking after homes across the district. We trace the fault, explain what we found and fix it, with a quote first for anything beyond a small repair."
+    sections:
+      - heading: "Electrical work we handle"
+        body: "Repairs and replacements in the home and around the garden."
+        points:
+          - "Power that trips or won't stay on: tracing the faulty circuit"
+          - "Dead sockets, switches and light fittings"
+          - "Replacing light fittings, switches and sockets"
+          - "Outdoor, garden and terrace lighting"
+          - "Power faults on water heaters, pumps and air conditioning units"
+          - "Timers and controls for water heaters and garden lighting"
+      - heading: "Rain, heat and dust"
+        body: "Outdoor electrics in Cyprus have a hard life. Summer heat cracks cable covers and fittings, dust gets into enclosures, and the first winter storms push water into anything that isn't sealed. A short check of outdoor sockets, lights and pool and pump connections before the wet season avoids most of the calls we get in November."
+      - heading: "When nobody is home"
+        body: "A trip in an empty house can switch off the fridge, the alarm, or the pump that keeps the pool clear, and nobody knows until the next visit. On our care plans we check the consumer unit and test the main circuits on every visit, and if something has tripped we find out why instead of just switching it back on."
+      - heading: "Clear advice, no surprises"
+        body: "Small repairs are done on the spot. For anything larger you get a written quote first, and photographs when the work is finished. If we find wiring that needs more than a repair, we say so plainly and explain the options."
+    faq:
+      - question: "My power keeps tripping. Can you find out why?"
+        answer: "Yes. That's one of the most common calls we get. We isolate the circuits one by one to find the fault, which is often a damp outdoor fitting, a water heater element or an appliance, and then repair or replace the part."
+      - question: "Can you fix outdoor and garden lighting?"
+        answer: "Yes. We repair and replace garden, terrace and wall lights, and seal connections so they survive the winter rain."
+      - question: "Can you sort out electrics while I'm abroad?"
+        answer: "Yes. We hold or collect keys, carry out the repair and send you photographs. Anything that changes the cost is agreed with you first."
+      - question: "How much does an electrical repair cost?"
+        answer: "It depends on what we find. Small repairs are handled straight away; larger jobs are quoted in writing before we start. Ask us for a free quote."
+    related: [plumber-paphos, handyman-paphos, villa-management-paphos]
+
+  - slug: handyman-paphos
+    kind: service
+    area: Paphos
+    service_type: "Handyman Services"
+    title: "Handyman in Paphos, Cyprus | Small Jobs & Repairs | Keyper"
+    description: "Handyman services in Paphos: doors, shutters, fly screens, curtain rails, shelves, flat-pack, sealant, grout and touch-up painting. One visit, one list, free quote."
+    keywords: "handyman Paphos, handyman services Cyprus, odd jobs Paphos, small repairs Paphos, furniture assembly Paphos, home repairs Paphos"
+    eyebrow: "Handyman"
+    h1: "Handyman Services in Paphos"
+    lede: "The list of small jobs that never quite gets done: the sticking door, the broken shutter, the shelf that needs putting up. Send it to us and we'll work through it in one visit."
+    intro_heading: "Small jobs, done properly, in one go"
+    intro_body:
+      - "Every home builds up a list. A fly screen that's torn, a cupboard door hanging off its hinge, silicone round the bath gone black, a curtain rail that never got fitted. None of it is urgent on its own, and it's hard to find anyone who'll come out for a ten-minute job. Together, though, it's the difference between a home that feels cared for and one that doesn't."
+      - "Our maintenance team in Paphos takes on those lists. Tell us what needs doing, with photos if you have them, and we'll quote and work through it in a single visit wherever we can."
+    sections:
+      - heading: "Typical handyman jobs"
+        body: "If it's on your list and it's a small repair or fitting job, ask us."
+        points:
+          - "Doors, locks, handles and hinges that stick or have dropped"
+          - "Shutters, fly screens and window catches"
+          - "Curtain rails, blinds, shelves, mirrors and pictures"
+          - "Flat-pack furniture assembly"
+          - "Re-sealing baths, showers and sinks; re-grouting tiles"
+          - "Touch-up painting, small plaster repairs and gate fixes"
+      - heading: "Getting a home ready"
+        body: "Owners often call us before a family visit, before guests arrive, before putting a property on the market or after a tenant leaves. We combine the small fixes with cleaning, garden and pool work if you need it, so the whole property is ready at once rather than job by job."
+      - heading: "From abroad, without the back-and-forth"
+        body: "Send the list by email or WhatsApp. We confirm the price before starting, do the work while you're away, and send photographs of each finished item so you can tick it off your list from wherever you are."
+      - heading: "When it turns out to be bigger"
+        body: "Sometimes a sticking door is a sign of movement, or a stained ceiling is a leak upstairs. Because the same team also does plumbing, electrical repairs, damp treatment and renovations, we can tell you what's really going on and quote for it, rather than just treating the symptom."
+    faq:
+      - question: "Is there a minimum job size?"
+        answer: "No. Small jobs are what this service is for. It's usually best value to group several together into one visit, and we'll suggest that when you send your list."
+      - question: "Do you supply materials?"
+        answer: "We can. We'll include materials in the quote, or fit items you've already bought, such as blinds, furniture or fittings."
+      - question: "Can you do the jobs while I'm not in Cyprus?"
+        answer: "Yes. We collect or hold keys, complete the work and send photographs of each finished job."
+      - question: "How much does a handyman visit cost?"
+        answer: "It depends on the list. Send us what needs doing and we'll give you a free quote before any work starts."
+    related: [plumber-paphos, electrician-paphos, renovations-paphos]

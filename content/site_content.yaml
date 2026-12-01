@@ -134,6 +134,9 @@ services:
     - {label: "Damp treatment & waterproofing", href: "damp-treatment-waterproofing-paphos.html"}
     - {label: "Renovations & upgrades", href: "renovations-paphos.html"}
     - {label: "New-build handover inspection", href: "new-build-handover-inspection-paphos.html"}
+    - {label: "Plumbing repairs", href: "plumber-paphos.html"}
+    - {label: "Electrical repairs", href: "electrician-paphos.html"}
+    - {label: "Handyman services", href: "handyman-paphos.html"}
     - {label: "Peyia", href: "property-management-peyia.html"}
     - {label: "Coral Bay", href: "property-management-coral-bay.html"}
     - {label: "Tala", href: "property-management-tala.html"}
@@ -392,6 +395,9 @@ footer:
         - {label: "Damp & Waterproofing", href: "damp-treatment-waterproofing-paphos.html"}
         - {label: "Renovations & Upgrades", href: "renovations-paphos.html"}
         - {label: "Handover Inspection", href: "new-build-handover-inspection-paphos.html"}
+        - {label: "Plumbing", href: "plumber-paphos.html"}
+        - {label: "Electrical Repairs", href: "electrician-paphos.html"}
+        - {label: "Handyman", href: "handyman-paphos.html"}
     - heading: Areas We Cover
       links:
         - {label: "All Areas", href: "areas.html"}
