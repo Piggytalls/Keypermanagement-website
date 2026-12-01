@@ -404,6 +404,7 @@ footer:
         - {label: "About Keyper", href: "about.html"}
         - {label: "Care Plans", href: "plans.html"}
         - {label: "Owner Guides", href: "guides.html"}
+        - {label: "Deutsch", href: "immobilienbetreuung-paphos.html"}
         - {label: "Contact", href: "contact.html"}
         - {label: "Privacy Policy", href: "privacy.html"}
         - {label: "Terms of Service", href: "terms.html"}

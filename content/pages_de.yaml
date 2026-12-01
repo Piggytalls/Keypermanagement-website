@@ -1,0 +1,208 @@
+# ==========================================================================
+# Keyper German pages (Deutsch) — rendered through templates/landing.html.j2
+# with lang="de" and hreflang links to their English counterparts.
+#
+# Edit this file, then run: python3 tools/build_site.py
+#
+# RULES:
+# 1. Each page is a translation/adaptation of an existing English page
+#    (`en_slug`; empty = the homepage). Keep facts identical to the English
+#    page. Don't invent specifics (no client counts, no German-speaking staff
+#    claims — the team works in English).
+# 2. Never put a personal name on these pages.
+# 3. `related` may only point at other pages in this file, so German readers
+#    stay in German.
+# ==========================================================================
+
+# Interface strings used by landing.html.j2 when a page has lang: de.
+ui:
+  home: "Startseite"
+  cta_quote: "Kostenloses Angebot"
+  faq_eyebrow: "Häufige Fragen"
+  faq_heading: "Ihre Fragen"
+  related_eyebrow: "Mehr von Keyper"
+  related_heading: "Weitere Leistungen auf Deutsch"
+  cta_heading: "Sprechen Sie mit jemandem vor Ort über Ihre Immobilie"
+  cta_body: "Sagen Sie uns, wo die Immobilie liegt und was sie braucht. Wir antworten in der Regel innerhalb eines Werktags, und das Angebot ist kostenlos."
+  whatsapp: "WhatsApp"
+  lang_note: "Unser Team arbeitet auf Englisch. Sie können uns aber gerne auf Deutsch schreiben, per E-Mail, WhatsApp oder über das Kontaktformular."
+  lang_switch: "English version"
+
+pages:
+
+  - slug: immobilienbetreuung-paphos
+    en_slug: ""
+    kind: service
+    lang: de
+    area: Paphos
+    service_type: "Immobilienbetreuung"
+    title: "Immobilienbetreuung in Paphos, Zypern | Keyper"
+    description: "Hausverwaltung und Immobilienbetreuung in Paphos für Eigentümer im Ausland: Kontrollbesuche mit Fotobericht, Schlüsselservice, Pool, Garten, Reparaturen."
+    keywords: "Immobilienbetreuung Paphos, Hausbetreuung Zypern, Hausverwaltung Paphos, Ferienhaus Betreuung Zypern, Schlüsselservice Paphos, Villa Betreuung Paphos"
+    eyebrow: "Immobilienbetreuung auf Zypern"
+    h1: "Immobilienbetreuung in Paphos"
+    lede: "Keyper betreut Villen, Apartments und Ferienhäuser im Bezirk Paphos für Eigentümer, die im Ausland leben. Wir kontrollieren, pflegen, reparieren und renovieren, und Sie bekommen nach jedem Besuch einen Bericht mit Fotos."
+    intro_heading: "Ein Team vor Ort, wenn Sie nicht da sind"
+    intro_body:
+      - "Wer ein Haus auf Zypern besitzt und den größten Teil des Jahres in Deutschland, Österreich oder der Schweiz lebt, kennt die Fragen: Ist nach dem Sturm alles dicht? Läuft die Poolpumpe? Kommt im Winter Feuchtigkeit in die Wände? Wer schaut nach, wenn der Nachbar einen Wasserfleck an der Fassade meldet?"
+      - "Genau dafür gibt es Keyper. Wir sind in Paphos ansässig, haben ein eigenes Wartungsteam und decken den ganzen Bezirk ab: Paphos-Stadt, Peyia, Coral Bay, Tala, Kissonerga, Chlorakas, Emba und Umgebung. Sie haben einen festen Ansprechpartner und wissen nach jedem Besuch, wie es Ihrem Haus geht."
+    sections:
+      - heading: "Regelmäßige Pflege und Kontrolle"
+        body: "Die laufende Betreuung, damit Ihr Haus genau so bleibt, wie Sie es verlassen haben. Wie oft wir kommen, richtet sich danach, wie Sie die Immobilie nutzen: wöchentlich, alle zwei Wochen oder monatlich."
+        points:
+          - "Kontrollbesuche innen und außen mit Fotobericht"
+          - "Sichere, versicherte Schlüsselverwahrung"
+          - "Reinigung und Wechsel zwischen Aufenthalten"
+          - "Poolpflege: Wasserwerte, Filter und Pumpe"
+          - "Garten- und Grundstückspflege das ganze Jahr"
+          - "Wartung der Klimaanlagen und Abholung der Post"
+      - heading: "Reparaturen, Feuchtigkeit und Renovierung"
+        body: "Unser eigenes Team in Paphos übernimmt Sanitär, Elektrik, Tischlerarbeiten und alltägliche Reparaturen. Wir finden heraus, woher Feuchtigkeit kommt, behandeln betroffene Wände und dichten Dächer, Terrassen und Balkone ab. Größere Vorhaben wie Bad, Küche oder ganze Räume renovieren wir ebenfalls. Vor Beginn erhalten Sie immer ein schriftliches Angebot, und nach Abschluss Fotos der fertigen Arbeit."
+      - heading: "Vermietung: Ferienwohnung oder Langzeitmiete"
+        body: "Wenn Sie vermieten möchten, übernehmen wir das für Sie. Bei Ferienvermietung kümmern wir uns um Inserate auf Plattformen wie Airbnb und Booking.com, Preise und Kalender, Gästenachrichten, Check-ins und Wechsel. Bei Langzeitmiete ziehen wir die Miete ein, betreuen die Mieter, erledigen Reparaturen und Kontrollen und schicken Ihnen eine monatliche Abrechnung."
+      - heading: "Betreuungspakete"
+        body: "Jedes Haus ist anders, deshalb wird jedes Paket an Ihre Immobilie angepasst und erst nach einer kostenlosen Beratung bepreist."
+        points:
+          - "Watch & Report: regelmäßige Kontrollen, Schlüssel, Post und Fotoberichte"
+          - "Full Care: zusätzlich Reinigung, Pool, Garten und Klimaanlagen"
+          - "White Glove: zusätzlich Gästevorbereitung, bevorzugte 24/7-Notfallhilfe und ein fester Verwalter"
+      - heading: "So fangen wir an"
+        body: "Sie erzählen uns in einem kostenlosen Gespräch, um welche Immobilie es geht, wie oft Sie selbst vor Ort sind und was wir übernehmen sollen. Daraus erstellen wir einen Plan mit Besuchsrhythmus. Bei der Schlüsselübergabe machen wir eine vollständige Erstbesichtigung, damit wir von Anfang an ein genaues Bild haben. Danach folgen die regelmäßigen Besuche und Berichte."
+    faq:
+      - question: "Was macht eine Immobilienbetreuung in Paphos genau?"
+        answer: "Wir kümmern uns um Ihre Villa oder Wohnung, während Sie nicht da sind: regelmäßige Kontrollbesuche, Schlüsselverwahrung, Reinigung, Pool- und Gartenpflege, Reparaturen, Postabholung und Notfallhilfe. Nach jedem Besuch erhalten Sie einen Bericht mit Fotos."
+      - question: "Wie schnell kann jemand bei meinem Haus sein?"
+        answer: "Unser Wartungsteam sitzt in Paphos und deckt den ganzen Bezirk ab. Bei den meisten Anliegen sind wir am selben oder am nächsten Tag vor Ort. Dringende Fälle wie Wasserschäden oder Sturmschäden werden sofort bearbeitet."
+      - question: "Kann ich auf Deutsch mit Ihnen kommunizieren?"
+        answer: "Unser Team arbeitet auf Englisch. Sie können uns trotzdem gerne auf Deutsch schreiben, und unsere Berichte sind vor allem Fotos, die in jeder Sprache verständlich sind."
+      - question: "Was kostet die Betreuung?"
+        answer: "Das hängt von der Größe der Immobilie, der Häufigkeit der Besuche und den gewünschten Leistungen ab. Schreiben Sie uns für ein kostenloses, unverbindliches Angebot."
+    related: [ferienhaus-verwaltung-paphos, renovierung-paphos, neubau-abnahme-paphos]
+
+  - slug: ferienhaus-verwaltung-paphos
+    en_slug: holiday-home-management-paphos
+    kind: service
+    lang: de
+    area: Paphos
+    service_type: "Ferienhausverwaltung"
+    title: "Ferienhaus-Verwaltung in Paphos, Zypern | Keyper"
+    description: "Ferienhaus-Verwaltung in Paphos für Eigentümer im Ausland: Gästewechsel, Reinigung, Bettwäsche, Willkommenspakete, Buchungen und Hilfe rund um die Uhr."
+    keywords: "Ferienhaus Verwaltung Paphos, Ferienwohnung Vermietung Zypern, Airbnb Verwaltung Paphos, Ferienhausbetreuung Zypern, Endreinigung Paphos"
+    eyebrow: "Ferienhäuser und Kurzzeitvermietung"
+    h1: "Ferienhaus-Verwaltung in Paphos"
+    lede: "Gäste beurteilen eine Unterkunft in den ersten zehn Minuten. Keyper sorgt dafür, dass diese zehn Minuten bei jeder Anreise gut laufen."
+    intro_heading: "Der Unterschied zwischen einem guten Haus und einem guten Aufenthalt"
+    intro_body:
+      - "Die meisten schlechten Bewertungen haben gar nichts mit dem Haus zu tun. Es geht um ein schlecht gemachtes Bett, eine Klimaanlage, die niemand geprüft hat, einen Mülleimer, der nicht geleert wurde, oder darum, dass niemand ans Telefon ging, als etwas kaputt war. All das ist eine Frage der Organisation, und all das lässt sich mit einem zuverlässigen Team vor Ort lösen."
+      - "Diese Arbeit übernehmen wir für Ferienhausbesitzer: das Haus selbst und das, was Gäste davon erleben, damit die Immobilie ihren guten Ruf verdient, statt gegen ihn anzukämpfen."
+    sections:
+      - heading: "Jeder Wechsel nach demselben Standard"
+        body: "Beständigkeit ist alles. Ein Haus, das vier von fünf Mal ausgezeichnet ist, hat ein Problem bei jedem fünften Gast."
+        points:
+          - "Komplette Reinigung zwischen den Aufenthalten nach fester Checkliste"
+          - "Frische Bettwäsche und Handtücher gewaschen und gewechselt"
+          - "Betten gemacht, Bäder aufgefüllt, Küche vorbereitet"
+          - "Klimaanlage, Warmwasser und Pool vor der Anreise geprüft"
+          - "Fotos des fertigen Hauses, nach Datum abgelegt"
+      - heading: "Inserate, Buchungen und Gästenachrichten"
+        body: "Wenn Sie die Vermietung nicht selbst machen möchten, übernehmen wir sie: Inserate erstellen oder verbessern, Kalender und Preise auf allen Plattformen aktuell halten, Fragen von Gästen vor und während des Aufenthalts beantworten und Ihnen eine übersichtliche Monatsabrechnung schicken. Wir helfen auch bei der Registrierung und den Unterlagen, die für die Kurzzeitvermietung auf Zypern nötig sind."
+      - heading: "Willkommenspakete und Vorbereitung der Anreise"
+        body: "Wer spät nach einem langen Flug ankommt, erinnert sich daran, ob kaltes Wasser, Kaffee und Milch bereitstanden. Wir stellen ein Willkommenspaket zusammen, besorgen das Nötigste und sorgen bei später Anreise für ein kühles, beleuchtetes Haus. Ein kleiner Aufwand, der sich in den Bewertungen deutlich bemerkbar macht."
+      - heading: "Jemand zum Anrufen, und jemand, der es repariert"
+        body: "Während des Aufenthalts sind wir der Ansprechpartner vor Ort. Weil wir Reparaturen mit dem eigenen Team erledigen, können wir Probleme meist direkt lösen, statt sie weiterzureichen. Defekte Klimaanlage, ausgefallener Warmwasserbereiter, verstopfter Abfluss: wenn möglich noch am selben Tag erledigt, und Sie erfahren danach, was passiert ist."
+      - heading: "Die langfristige Pflege"
+        body: "Ferienhäuser altern schneller als privat genutzte Häuser. Wir behalten den Verschleiß im Blick, von Matratzen, Fugen und Silikon über Farbe und Pooltechnik bis zu den Gartenmöbeln, und melden, was ersetzt werden sollte, bevor es Buchungen kostet. Am besten planen wir solche Arbeiten in die ruhigen Monate ein."
+    faq:
+      - question: "Übernehmen Sie Buchungen und Zahlungen der Gäste?"
+        answer: "Ja, wenn Sie das möchten. Wir können die Vermietung komplett übernehmen: Ihre Inserate auf Plattformen wie Airbnb und Booking.com, Preise und Kalender, Gästenachrichten, Check-ins und eine monatliche Abrechnung über Einnahmen und Kosten. Wenn Sie die Buchungen lieber selbst machen, richten wir uns nach Ihrem Kalender und kümmern uns um das Haus."
+      - question: "Was passiert zwischen den Saisons?"
+        answer: "Dann sollten Wartung, Grundreinigung, Reparaturen und eventuelle Renovierungen stattfinden. Ein Haus, das über den Winter gepflegt wurde, startet frisch in die Saison, und das ist deutlich günstiger, als dieselben Arbeiten zwischen zwei Buchungen zu erledigen."
+      - question: "Stellen Sie die Bettwäsche oder wir?"
+        answer: "Beides ist möglich. Die meisten Eigentümer haben mehrere Sätze im Haus, die wir waschen und wechseln. Wir können die Wäsche auch organisieren, wenn Sie keinen Vorrat halten möchten. So oder so sorgen wir dafür, dass bei einem Wechsel nie etwas fehlt."
+    related: [immobilienbetreuung-paphos, renovierung-paphos, neubau-abnahme-paphos]
+
+  - slug: renovierung-paphos
+    en_slug: renovations-paphos
+    kind: service
+    lang: de
+    area: Paphos
+    service_type: "Renovierung und Modernisierung"
+    title: "Renovierung in Paphos, Zypern | Keyper"
+    description: "Renovierung und Modernisierung in Paphos: Fliesen, Putz, Malerarbeiten und Tischlerei bis zu Bad, Küche und ganzen Räumen. Schriftliches Angebot vorab."
+    keywords: "Renovierung Paphos, Hausrenovierung Zypern, Badsanierung Paphos, Küchenrenovierung Paphos, Fliesenleger Paphos, Modernisierung Zypern"
+    eyebrow: "Renovierung und Modernisierung"
+    h1: "Renovierung in Paphos"
+    lede: "Vom müden Badezimmer bis zum kompletten Umbau eines Raumes, ausgeführt von dem Team, das sich ohnehin schon um Ihr Haus kümmert."
+    intro_heading: "Eine Renovierung aus dem Ausland steuern"
+    intro_body:
+      - "Bei Renovierungen aus der Ferne haben viele Eigentümer im Ausland schlechte Erfahrungen gemacht. Die Arbeit beginnt, der Umfang wächst, die Kommunikation wird dünner, und um zu sehen, was wirklich passiert, muss man hinfliegen. Dann ist das Geld oft schon ausgegeben."
+      - "Wir gehen es umgekehrt an: ein schriftliches Angebot, bevor irgendetwas beginnt, Fotos während der Arbeiten und ein fester Ansprechpartner, der Ihr Haus schon vor diesem Auftrag kannte und es auch danach weiter betreut."
+    sections:
+      - heading: "Welche Arbeiten wir übernehmen"
+        body: "Kleine Aufträge und größere Projekte. Die Bandbreite ist groß, weil dasselbe Team auch Ihre laufende Wartung übernimmt."
+        points:
+          - "Renovierung von Bad und Küche"
+          - "Fliesen, Putz und Außenputz"
+          - "Maler- und Lackierarbeiten innen und außen"
+          - "Tischlerarbeiten, Einbauschränke, Türen und Fenster"
+          - "Komplette Raumrenovierungen und Grundrissänderungen"
+          - "Instandsetzung nach Feuchtigkeits- oder Wasserschäden"
+      - heading: "Angebot vor Beginn, Fotos nach Abschluss"
+        body: "Keine Arbeit beginnt ohne ein schriftliches Angebot, dem Sie zugestimmt haben. Wenn hinter einer Wand etwas Unerwartetes auftaucht, was bei älteren Häusern vorkommt, erfahren Sie davon und erhalten einen Preis, bevor wir weitermachen, und nicht erst mit der Schlussrechnung. Mit den Fotos während der Arbeiten können Sie den Fortschritt verfolgen, ohne vor Ort zu sein."
+      - heading: "Renovieren rund um den Vermietungskalender"
+        body: "Wenn das Haus vermietet wird, muss die Arbeit in die Lücken passen. Wir legen Renovierungen in die ruhigen Monate und planen sie, wo es geht, um die Buchungen herum, damit ein neues Bad Sie nicht eine ganze Saison an Einnahmen kostet."
+      - heading: "Modernisierungen, die sich lohnen"
+        body: "Nicht jede Verbesserung ist ihr Geld wert. Diejenigen, die sich verlässlich auszahlen, etwa bessere Klimaanlagen, richtige Dämmung und Abdichtung, ein Bad, das auf Fotos gut aussieht, oder ein Außenbereich, der im Sommer nutzbar ist, tun das über niedrigere Betriebskosten, bessere Buchungen oder einen besseren Verkaufspreis. Wir sagen Ihnen auch, wenn wir eine Arbeit für nicht lohnend halten."
+    faq:
+      - question: "Machen Sie komplette Renovierungen oder nur kleine Arbeiten?"
+        answer: "Beides. Von Fliesen, Putz, Malerarbeiten und Tischlerei bis zu Bad, Küche und ganzen Räumen. Wenn ein Projekt lizenzierte Fachbetriebe oder Genehmigungen außerhalb unseres Bereichs braucht, sagen wir Ihnen das offen, statt es trotzdem zu übernehmen."
+      - question: "Woher weiß ich vorher, was es kostet?"
+        answer: "Sie erhalten ein schriftliches Angebot, bevor die Arbeit beginnt, und nichts geht weiter, bevor Sie zugestimmt haben. Taucht während der Arbeiten etwas Unvorhergesehenes auf, wird es separat bepreist und abgestimmt."
+      - question: "Können Sie renovieren, während ich nicht auf Zypern bin?"
+        answer: "Ja, das ist bei uns der Normalfall. Wir verwahren die Schlüssel, regeln den Zugang, schicken Fotos vom Fortschritt und treffen die vereinbarten Alltagsentscheidungen. Bei allem, was Umfang oder Kosten ändert, fragen wir Sie."
+      - question: "Übernehmen Sie Reparaturen nach Wasserschäden oder Feuchtigkeit?"
+        answer: "Ja, oft ist das derselbe Auftrag. Sobald die Ursache behoben und das Mauerwerk trocken ist, übernimmt unser Team Putz, Fliesen und Malerarbeiten, damit der Raum wieder in Ordnung ist."
+    related: [immobilienbetreuung-paphos, neubau-abnahme-paphos, ferienhaus-verwaltung-paphos]
+
+  - slug: neubau-abnahme-paphos
+    en_slug: new-build-handover-inspection-paphos
+    kind: service
+    lang: de
+    area: Paphos
+    service_type: "Neubau-Abnahme"
+    title: "Neubau-Abnahme und Mängelprüfung in Paphos | Keyper"
+    description: "Unabhängige Abnahme für Neubauten in Paphos: Fotobericht Raum für Raum in 48 Stunden, Mängelliste für den Bauträger und Nachkontrolle. Ab €290."
+    keywords: "Neubau Abnahme Paphos, Mängelprüfung Zypern, Bauabnahme Paphos, Übergabe Neubau Zypern, Mängelliste Neubau Paphos, Hausübergabe Zypern"
+    eyebrow: "Abnahme vor der Übergabe"
+    h1: "Neubau-Abnahme in Paphos"
+    lede: "Bevor Sie die Schlüssel zu Ihrem neuen Haus annehmen, sollte jemand Unabhängiges durch jeden Raum gehen und aufschreiben, was noch nicht stimmt."
+    intro_heading: "Warum die Übergabe der entscheidende Moment ist"
+    intro_body:
+      - "Wer auf Plan kauft, wartet lange auf die Fertigstellung. Wenn der Tag dann kommt, ist der Druck groß: unterschreiben, Schlüssel nehmen, weiter. Viele Käufer fliegen nur für ein paar Tage ein oder können gar nicht vor Ort sein."
+      - "Dabei lassen sich Mängel bei der Übergabe am günstigsten beheben. Eine klemmende Tür, eine hohl klingende Fliese, eine Klimaanlage, die nur kühlt, eine Terrasse, auf der nach Regen das Wasser steht: Schriftlich bei der Übergabe festgehalten, ist das Sache des Bauträgers. Sechs Monate später aus dem Ausland entdeckt, wird daraus ein Streit."
+    sections:
+      - heading: "Was die Abnahme umfasst"
+        body: "Eine Sicht- und Funktionsprüfung, ausgerichtet auf das, was bei neuen Häusern auf Zypern tatsächlich schiefgeht. Jeder Punkt wird fotografiert und als in Ordnung, mangelhaft oder unfertig markiert."
+        points:
+          - "Flachdächer, Dachterrassen und Balkone: Gefälle, Entwässerung und stehendes Wasser"
+          - "Türen, Fenster, Rollläden und Fliegengitter: Schlösser, Dichtungen, Ausrichtung und Kratzer"
+          - "Sanitär, Wasserdruck, Abflüsse und die Solaranlage für Warmwasser"
+          - "Elektrik, Beleuchtung und jede Klimaanlage im Heiz- und Kühlbetrieb"
+          - "Küchen und Bäder: Schränke, Geräte, Fliesen, Fugen und Silikon"
+          - "Bei Villen: Pool, Technikraum, Bewässerung und Zäune"
+      - heading: "Ein Bericht, mit dem Ihr Bauträger arbeiten kann"
+        body: "Innerhalb von 48 Stunden erhalten Sie einen Bericht mit Fotos und einer nummerierten Mängelliste, Raum für Raum geordnet, damit das Team des Bauträgers sie direkt abarbeiten kann. Wenn man Ihnen meldet, dass alles behoben ist, gehen wir noch einmal hin und schicken Ihnen eine kurze Nachkontrolle: was erledigt ist und was noch offen ist."
+      - heading: "Wenn Sie am Tag nicht dabei sein können"
+        body: "Wir können die Übergabe für Sie wahrnehmen, Schlüssel und Fernbedienungen zählen, die Zählerstände fotografieren, Anleitungen und Garantien einsammeln und die Schlüssel ab dem ersten Tag verwahren. Sie können sich auch per Videoanruf dazuschalten und jeden Punkt sehen, sobald wir ihn finden."
+      - heading: "Was die Abnahme nicht ist"
+        body: "Es ist eine Prüfung von Oberflächen, Ausstattung und Haustechnik, kein statisches Gutachten. Sehen wir etwas, das nach einem baulichen Problem aussieht, etwa wachsende Risse oder Anzeichen von Bewegung, steht das im Bericht zusammen mit der Empfehlung, einen zugelassenen Bauingenieur hinzuzuziehen. Fragen zu Ihrem Vertrag und den Pflichten des Bauträgers gehören zu Ihrem Anwalt, und der Bericht gibt ihm eine konkrete Grundlage."
+    faq:
+      - question: "Was kostet eine Neubau-Abnahme?"
+        answer: "Apartments ab €290 und Villen ab €450, inklusive Pool und Garten. Eine Nachkontrolle nach den Reparaturen des Bauträgers kostet ab €150. Den Festpreis bestätigen wir vor der Buchung."
+      - question: "Wann sollte ich die Abnahme buchen?"
+        answer: "Sobald Ihr Bauträger Ihnen einen Übergabetermin nennt. Idealerweise findet die Prüfung kurz bevor Sie das Übergabeprotokoll unterschreiben statt, damit die Mängelliste beigefügt werden kann."
+      - question: "Muss ich dafür auf Zypern sein?"
+        answer: "Nein. Die meisten unserer Kunden sind es nicht. Wir stimmen den Zugang mit dem Bauträger ab, führen die Prüfung durch und schicken den Bericht per E-Mail. Wenn Sie möchten, können Sie per Videoanruf live dabei sein."
+      - question: "Was passiert nach der Übergabe?"
+        answer: "Das entscheiden Sie. Viele Eigentümer bitten uns, die Schlüssel zu behalten und das Haus vom ersten Tag an zu betreuen, damit das neue Zuhause nie leer und unkontrolliert bleibt."
+    related: [immobilienbetreuung-paphos, renovierung-paphos, ferienhaus-verwaltung-paphos]
