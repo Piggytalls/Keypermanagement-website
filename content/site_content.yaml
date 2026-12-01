@@ -28,6 +28,17 @@ business:
   longitude: "32.4101316"
   price_range: "€€"
   founding_year: 2026
+  # Must match the Google Business Profile hours exactly (checked 1 Dec 2026).
+  # Rendered as openingHoursSpecification in the homepage schema.
+  opening_hours:
+    - {days: [Monday, Tuesday, Wednesday, Thursday, Friday], opens: "09:00", closes: "17:00"}
+    - {days: [Saturday], opens: "09:00", closes: "13:00"}
+  languages: [English]
+  # Other public listings of the business, added to the schema's sameAs so
+  # search engines and AI assistants can tie them to this website.
+  # Never add personal profiles here.
+  other_profiles:
+    - "https://www.expat.com/en/business/145477_keyper-property-management-paphos.html"
 
 legal:
   last_updated: "31 July 2026"
