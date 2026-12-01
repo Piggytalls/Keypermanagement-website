@@ -1,10 +1,16 @@
 <!--
   GENERATED FILE — do not hand-edit.
-  Source: content/landing_pages.yaml + templates/landing.html.j2
+  Source: content/landing_pages.yaml (or pages_de.yaml) + templates/landing.html.j2
   Rebuild with: python3 tools/build_site.py
 -->
+{% import "_page_meta.html.j2" as pm with context %}
+{% set t = ui or {} %}
+{% set is_de = page.lang == 'de' %}
+{% set en_key = (page.en_slug or 'index') if is_de else page.slug %}
+{% set de_twin = de_alternates.get(page.slug) if not is_de else None %}
+{% set en_href = ('index.html' if en_key == 'index' else en_key ~ '.html') %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang or 'en' }}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +20,7 @@
 <meta name="author" content="{{ business.legal_name }}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{{ business.domain }}/{{ page.slug }}.html">
+{{ pm.hreflang(en_key) }}
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
@@ -22,7 +29,7 @@
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
 <meta property="og:url" content="{{ business.domain }}/{{ page.slug }}.html">
-<meta property="og:locale" content="{{ seo.og_locale }}">
+<meta property="og:locale" content="{{ 'de_DE' if is_de else seo.og_locale }}">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
@@ -81,7 +88,7 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ business.domain }}/" },
+    { "@type": "ListItem", "position": 1, "name": "{{ t.home or 'Home' }}", "item": "{{ business.domain }}/" },
     { "@type": "ListItem", "position": 2, "name": "{{ page.h1 }}", "item": "{{ business.domain }}/{{ page.slug }}.html" }
   ]
 }
@@ -112,7 +119,7 @@
 <body>
 
 {% set subpage = true %}
-{% set active = "handover" if page.slug == "new-build-handover-inspection-paphos" else "" %}
+{% set active = "handover" if page.slug in ["new-build-handover-inspection-paphos", "neubau-abnahme-paphos"] else "" %}
 {% include "_header.html.j2" %}
 
 <main id="main">
@@ -121,7 +128,7 @@
 <section class="landing-hero">
   <div class="container landing-narrow">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a>
+      <a href="index.html">{{ t.home or 'Home' }}</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{{ page.h1 }}</span>
     </nav>
@@ -129,9 +136,14 @@
     <h1>{{ page.h1 }}</h1>
     <p class="landing-lede">{{ page.lede }}</p>
     <div class="landing-actions">
-      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+      <a href="contact.html" class="btn btn-primary">{{ t.cta_quote or 'Get a Free Quote' }}</a>
       <a href="tel:{{ business.phone_href }}" class="btn btn-outline">{{ icon('phone') }} {{ business.phone_display }}</a>
     </div>
+    {%- if is_de %}
+    <p class="landing-lang-note">{{ t.lang_note }} <a href="{{ en_href }}" hreflang="en" lang="en">{{ t.lang_switch }}</a></p>
+    {%- elif de_twin %}
+    <p class="landing-lang-note"><a href="{{ de_twin }}.html" hreflang="de" lang="de">Diese Seite auf Deutsch</a></p>
+    {%- endif %}
   </div>
 </section>
 
@@ -169,8 +181,8 @@
 <section class="landing-faq">
   <div class="container landing-narrow">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Frequently Asked</span>
-      <h2>{{ page.h1 }} — your questions</h2>
+      <span class="eyebrow">{{ t.faq_eyebrow or 'Frequently Asked' }}</span>
+      <h2>{% if is_de %}{{ page.h1 }}: {{ t.faq_heading }}{% else %}{{ page.h1 }} — your questions{% endif %}</h2>
     </div>
     <div class="faq-list" data-reveal>
       {%- for item in page.faq %}
@@ -189,8 +201,8 @@
 <section class="landing-related">
   <div class="container">
     <div class="section-head center" data-reveal>
-      <span class="eyebrow">Also From Keyper</span>
-      <h2>Related services &amp; areas</h2>
+      <span class="eyebrow">{{ t.related_eyebrow or 'Also From Keyper' }}</span>
+      <h2>{{ t.related_heading or 'Related services & areas' }}</h2>
     </div>
     <div class="related-grid">
       {%- for slug in page.related %}
@@ -209,11 +221,11 @@
 <!-- ===================== CTA ===================== -->
 <section class="landing-cta">
   <div class="container">
-    <h2>Talk to someone local about your property</h2>
-    <p>Tell us where it is and what it needs. We usually reply within one working day — and the quote is free.</p>
+    <h2>{{ t.cta_heading or 'Talk to someone local about your property' }}</h2>
+    <p>{{ t.cta_body or 'Tell us where it is and what it needs. We usually reply within one working day — and the quote is free.' }}</p>
     <div class="landing-actions center">
-      <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
-      <a href="https://wa.me/{{ business.whatsapp_number }}" class="btn btn-ghost" target="_blank" rel="noopener">{{ icon('whatsapp') }} WhatsApp Us</a>
+      <a href="contact.html" class="btn btn-primary">{{ t.cta_quote or 'Get a Free Quote' }}</a>
+      <a href="https://wa.me/{{ business.whatsapp_number }}" class="btn btn-ghost" target="_blank" rel="noopener">{{ icon('whatsapp') }} {{ t.whatsapp or 'WhatsApp Us' }}</a>
     </div>
   </div>
 </section>

@@ -22,6 +22,14 @@
     <priority>0.8</priority>
   </url>
 {% endfor %}
+{% for page in de_pages %}
+  <url>
+    <loc>{{ business.domain }}/{{ page.slug }}.html</loc>
+    <lastmod>{{ build_date }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{% endfor %}
 {% for post in posts %}
   <url>
     <loc>{{ business.domain }}/{{ post.slug }}.html</loc>

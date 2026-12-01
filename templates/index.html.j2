@@ -5,6 +5,7 @@
 -->
 {% import "_spotlight.html.j2" as spot %}
 {% import "_contact_form.html.j2" as cf with context %}
+{% import "_page_meta.html.j2" as pm with context %}
 {% set active = "" %}
 <!DOCTYPE html>
 <html lang="en">
@@ -17,6 +18,7 @@
 <meta name="author" content="{{ business.legal_name }}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{{ business.domain }}/">
+{{ pm.hreflang("index") }}
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">

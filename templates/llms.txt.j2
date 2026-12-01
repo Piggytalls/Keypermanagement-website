@@ -32,6 +32,12 @@ Keyper looks after villas, apartments and holiday homes in Paphos district for o
 - [{{ post.h1 }}]({{ business.domain }}/{{ post.slug }}.html): {{ post.description }}
 {% endfor %}
 
+## Deutsch (German pages)
+
+{% for page in de_pages %}
+- [{{ page.h1 }}]({{ business.domain }}/{{ page.slug }}.html): {{ page.description }}
+{% endfor %}
+
 ## Company
 
 - [About Keyper]({{ business.domain }}/about.html)
