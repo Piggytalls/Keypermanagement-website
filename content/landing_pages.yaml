@@ -265,6 +265,10 @@ pages:
     eyebrow: "Damp & Waterproofing"
     h1: "Damp Treatment & Waterproofing in Paphos"
     lede: "Painting over damp hides it until spring. We find where the water is actually getting in, then stop it."
+    image: "assets/img/photos/damp-check.jpg"
+    image_alt: "Checking a damp patch on the outside wall of a Paphos villa, next to a rainwater downpipe"
+    image_w: 1200
+    image_h: 1177
     intro_heading: "Why Cyprus properties get damp"
     intro_body:
       - "People are often surprised that damp is a problem in a place this dry. It's precisely because of how the year splits: a long hot season, then concentrated winter rain hitting flat roofs, terraces and balconies that have spent months baking and moving in the heat."
