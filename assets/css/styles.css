@@ -1976,3 +1976,19 @@ section {
   max-width: 60ch;
 }
 .landing-lang-note a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Landing page photo (Dec 2026) */
+.landing-figure {
+  margin: 0 0 clamp(24px, 4vw, 40px);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(62, 55, 37, 0.12);
+}
+.landing-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 60% 45%;
+}
