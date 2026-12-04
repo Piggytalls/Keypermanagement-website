@@ -27,7 +27,7 @@
 <meta property="og:site_name" content="{{ business.legal_name }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
-<meta property="og:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
+<meta property="og:image" content="{{ business.domain }}/{{ page.image or 'assets/img/keyper-logo.png' }}">
 <meta property="og:url" content="{{ business.domain }}/{{ page.slug }}.html">
 <meta property="og:locale" content="{{ 'de_DE' if is_de else seo.og_locale }}">
 
@@ -35,7 +35,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title }}">
 <meta name="twitter:description" content="{{ page.description }}">
-<meta name="twitter:image" content="{{ business.domain }}/assets/img/keyper-logo.png">
+<meta name="twitter:image" content="{{ business.domain }}/{{ page.image or 'assets/img/keyper-logo.png' }}">
 
 <!-- Geo / local SEO -->
 <meta name="geo.region" content="{{ seo.geo_region }}">
@@ -150,7 +150,10 @@
 <!-- ===================== INTRO ===================== -->
 <section class="landing-body">
   <div class="container landing-narrow">
-    <h2 data-reveal>{{ page.intro_heading }}</h2>
+    {%+ if page.image %}<figure class="landing-figure" data-reveal>
+      <img src="{{ page.image }}" alt="{{ page.image_alt or '' }}" width="{{ page.image_w or 1200 }}" height="{{ page.image_h or 800 }}" loading="lazy" decoding="async">
+    </figure>
+    {% endif %}<h2 data-reveal>{{ page.intro_heading }}</h2>
     {%- for para in page.intro_body %}
     <p data-reveal>{{ para }}</p>
     {%- endfor %}
