@@ -99,14 +99,14 @@ hero:
   secondary_cta: {label: "Call Keyper", href: "tel:+35797950559", icon: phone}
   trust_items:
     - {icon: shield-check, text: "Fully insured & vetted"}
-    - {icon: clock, text: "24/7 on-call support"}
+    - {icon: clock, text: "Same or next-day call-outs"}
     - {icon: grid, text: "Photo-verified visits"}
     - {icon: shield, text: "Local, English-speaking team"}
     - {icon: van, text: "In-house maintenance team"}
   card:
     icon: pin
     title: "Covering Paphos district-wide"
-    subtitle: "8 areas, one dedicated team"
+    subtitle: "9 areas, one dedicated team"
 
 areas_list:
   - Paphos
@@ -117,6 +117,7 @@ areas_list:
   - Kissonerga
   - Chlorakas
   - Emba
+  - Yeroskipou
 
 services:
   eyebrow: "What We Do"
@@ -140,6 +141,8 @@ services:
     - {label: "Peyia", href: "property-management-peyia.html"}
     - {label: "Coral Bay", href: "property-management-coral-bay.html"}
     - {label: "Tala", href: "property-management-tala.html"}
+    - {label: "Kato Paphos", href: "property-management-kato-paphos.html"}
+    - {label: "Yeroskipou", href: "property-management-yeroskipou.html"}
     - {label: "Chlorakas & Kissonerga", href: "property-management-chlorakas.html"}
   # Rendered as labelled groups, not one flat grid. Keep each group's `items`
   # a multiple of 3 so no row is left with an orphan card (grid is 3-up).
@@ -153,7 +156,7 @@ services:
           description: "Scheduled visits inside and out, every time, with a full photo report sent straight to you."
         - icon: key
           title: "Key Holding & Secure Access"
-          description: "Safe, insured key custody so we can act the moment you need us to, day or night."
+          description: "Safe, insured key custody so we can get in quickly whenever something needs attention."
         - icon: clean
           title: "Cleaning & Changeovers"
           description: "Routine housekeeping and guest turnover cleaning, done properly every single time."
@@ -204,14 +207,14 @@ services:
           description: "Guest arrivals, tenancy check-in and check-out inventories, turnover cleaning and getting the property ready for the next stay."
 
     - label: "Always On Hand"
-      note: "A local team you can actually reach — whether it's a burst pipe at midnight or guests arriving on Friday."
+      note: "A local team you can actually reach — whether it's a burst pipe or guests arriving on Friday."
       items:
         - icon: van
           title: "Maintenance Team On Call"
           description: "An in-house team based in Paphos, ready to visit your property — usually the same day or the next."
         - icon: shield-clock
-          title: "24/7 Emergency Support"
-          description: "Around-the-clock response if something needs urgent attention at your property."
+          title: "Emergency Call-Outs"
+          description: "Urgent problems like leaks or storm damage attended to straight away, with 24/7 emergency response on our Premium plan."
         - icon: gift
           title: "Welcome Packs & Guest Prep"
           description: "Fresh linens, groceries and a warm welcome ready for your guests' arrival."
@@ -262,8 +265,8 @@ why:
       title: "Full Transparency"
       description: "Photo updates and digital reports after every visit, so nothing is ever a surprise."
     - icon: clock
-      title: "Always On Call"
-      description: "A real, single point of contact for anything your property needs, any time."
+      title: "Always Reachable"
+      description: "A real, single point of contact for anything your property needs, by phone, WhatsApp or email."
     - icon: search-plain
       title: "Discreet & Trustworthy"
       description: "Vetted, insured and careful with your home — and your privacy — at every step."
@@ -285,7 +288,7 @@ process:
 plans:
   eyebrow: "Care Plans"
   heading: "A plan for every kind of owner"
-  intro: "Every home is different, so every plan is built around yours. Get in touch and we'll tailor the details and pricing to fit."
+  intro: "Every home is different, so every plan is built around yours. Any service not in your plan, from cleaning to pool care, can be added on request. Get in touch and we'll tailor the details and pricing to fit."
   items:
     - tag: Basic
       name: "Watch & Report"
@@ -346,7 +349,7 @@ faq:
     - question: "Do you manage long-term and holiday rentals?"
       answer: "Yes. For holiday lets we can run listings, bookings, guest messages, check-ins and changeovers. For long-term rentals we collect the rent, look after the tenant, handle repairs and inspections, and manage check-in and check-out. Finding new tenants is done by a licensed estate agent, and we take over from the day the tenancy starts."
     - question: "Which areas of Paphos do you cover?"
-      answer: "We cover Paphos town and the wider district including Peyia, Coral Bay, Tala, Polis Chrysochous, Kissonerga, Chlorakas and Emba."
+      answer: "We cover Paphos town and the wider district including Kato Paphos, Peyia, Coral Bay, Tala, Polis Chrysochous, Kissonerga, Chlorakas, Emba and Yeroskipou."
     - question: "How much does property management cost in Paphos?"
       answer: "Pricing depends on the size of your property, how often you need visits, and which services you choose. Get in touch for a free, no-obligation quote tailored to your home."
 
@@ -375,7 +378,7 @@ contact:
 
 footer:
   description: "Attentive, discreet property management for overseas owners in Paphos, Cyprus. The keeper of your Paphos home."
-  tagline: "Designed for owners who trust Paphos to Keyper."
+  tagline: "Your Paphos home, looked after while you're away."
   social:
     - {icon: facebook, label: "Keyper on Facebook", href: "https://www.facebook.com/profile.php?id=61591649864885"}
     - {icon: instagram, label: "Keyper on Instagram", href: "https://www.instagram.com/keypermanagement/"}
@@ -405,6 +408,8 @@ footer:
         - {label: "Coral Bay", href: "property-management-coral-bay.html"}
         - {label: Tala, href: "property-management-tala.html"}
         - {label: "Chlorakas & Kissonerga", href: "property-management-chlorakas.html"}
+        - {label: "Kato Paphos", href: "property-management-kato-paphos.html"}
+        - {label: "Yeroskipou", href: "property-management-yeroskipou.html"}
     - heading: Company
       links:
         - {label: "About Keyper", href: "about.html"}
@@ -460,7 +465,7 @@ cta_band:
 site_pages:
   services:
     title: "Property Services in Paphos | Care, Repairs & Renovations | Keyper"
-    description: "Every Keyper service in one place: inspections, key holding, cleaning, pool and garden care, repairs, damp treatment, renovations and 24/7 support in Paphos."
+    description: "Every Keyper service in one place: inspections, key holding, cleaning, pool and garden care, repairs, damp treatment, renovations and emergency call-outs in Paphos."
     eyebrow: "Our Services"
     h1: "Everything your Paphos property needs"
     lede: "Routine care, repairs and the projects you have been putting off, handled by one local team that already knows your home."
@@ -505,7 +510,7 @@ site_pages:
         href: "damp-treatment-waterproofing-paphos.html"
   areas:
     title: "Areas We Cover in Paphos District | Keyper Property Management"
-    description: "Keyper looks after homes across Paphos district: Paphos town, Peyia, Coral Bay, Tala, Kissonerga, Chlorakas, Emba and Polis Chrysochous."
+    description: "Keyper looks after homes across Paphos district: Kato Paphos, Peyia, Coral Bay, Tala, Chlorakas, Emba, Yeroskipou and Polis Chrysochous."
     eyebrow: "Where We Work"
     h1: "Covering the whole of Paphos district"
     lede: "Our team is based in Paphos and out across the district every day, so most properties can be visited the same day or the next."
@@ -515,9 +520,9 @@ site_pages:
       - {name: "Peyia", note: "Hillside villas exposed to wind and winter rain.", href: "property-management-peyia.html"}
       - {name: "Coral Bay", note: "Busy holiday lets that need turnovers all season.", href: "property-management-coral-bay.html"}
       - {name: "Tala", note: "Pools, gardens and hilltop homes above Paphos.", href: "property-management-tala.html"}
-      - {name: "Chlorakas & Kissonerga", note: "Coastal apartments and villas close to the sea.", href: "property-management-chlorakas.html"}
-      - {name: "Paphos town & Kato Paphos", note: "Apartments and townhouses near the harbour and centre.", href: "contact.html"}
-      - {name: "Emba & Yeroskipou", note: "Family homes and new developments just outside town.", href: "contact.html"}
+      - {name: "Chlorakas, Kissonerga & Emba", note: "Coastal apartments, village houses and villas just north of town.", href: "property-management-chlorakas.html"}
+      - {name: "Paphos town & Kato Paphos", note: "Apartments and townhouses near the harbour and centre.", href: "property-management-kato-paphos.html"}
+      - {name: "Yeroskipou", note: "Family homes and new developments just east of town.", href: "property-management-yeroskipou.html"}
   about:
     title: "About Keyper | Local Property Management Team in Paphos"
     description: "Keyper is a Paphos-based property management company with its own maintenance team, looking after homes for owners who live abroad."

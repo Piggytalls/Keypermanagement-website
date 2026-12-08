@@ -71,11 +71,11 @@ pages:
     area: Coral Bay
     service_type: "Property Management"
     title: "Property Management in Coral Bay, Cyprus | Keyper"
-    description: "Coral Bay property management for holiday-home and rental owners. Guest changeovers, cleaning, pool care, maintenance and 24/7 response all season."
+    description: "Coral Bay property management for holiday-home and rental owners. Guest changeovers, cleaning, pool care, maintenance and fast emergency response all season."
     keywords: "property management Coral Bay, holiday let management Coral Bay, changeover cleaning Coral Bay Cyprus"
     eyebrow: "Coral Bay · Paphos District"
     h1: "Property Management in Coral Bay"
-    lede: "Coral Bay properties work hardest in the months you're least able to be there. Keyper handles the turnovers, the upkeep and the things that go wrong at 9pm on a Saturday."
+    lede: "Coral Bay properties work hardest in the months you're least able to be there. Keyper handles the turnovers, the upkeep and the things that go wrong mid-stay."
     intro_heading: "A resort address means a busier property"
     intro_body:
       - "Coral Bay is a short-let market. Owners here tend to have guests in and out through the season, which changes what management means — it's less about checking on an empty house and more about a property being genuinely ready, again and again, on a deadline."
@@ -95,7 +95,7 @@ pages:
         body: "Guests don't call the owner, they call whoever answers. A failed A/C unit in August or a blocked drain on a changeover day needs a person in Paphos with keys, not an email chain across three time zones. Our maintenance team can usually be there the same day."
     faq:
       - question: "Do you manage properties that are let out to holiday guests?"
-        answer: "Yes. We handle the property side — changeover cleaning, linens, welcome preparation, maintenance and emergency response. We don't act as a letting agent or handle bookings and guest payments, so we work alongside whatever platform or agent you already use."
+        answer: "Yes. We handle the property side — changeover cleaning, linens, welcome preparation, maintenance and emergency response — and we can run the letting too if you'd like: listings, calendar, guest messages and check-ins. If you already have an agent or manage bookings yourself, we work alongside that instead."
       - question: "How quickly can you turn a property around between guests?"
         answer: "Same-day changeovers are normal in season, provided we know the schedule in advance. The earlier we have your booking calendar, the more reliably we can staff the busy weeks."
       - question: "What happens if a guest reports a problem while they're staying?"
@@ -174,6 +174,78 @@ pages:
         answer: "We can raise and chase communal issues we spot during visits — drainage, lighting, shared area damage — and keep you informed. We don't represent you legally or vote on your behalf at owners' meetings."
     related: [villa-management-paphos, holiday-home-management-paphos, renovations-paphos]
 
+  - slug: property-management-kato-paphos
+    kind: area
+    area: Kato Paphos
+    service_type: "Property Management"
+    title: "Property Management in Kato Paphos | Apartments & Townhouses | Keyper"
+    description: "Kato Paphos property management for apartment and townhouse owners abroad. Leak checks, key holding, cleaning, holiday-let changeovers and repairs."
+    keywords: "property management Kato Paphos, apartment management Kato Paphos, key holding Kato Paphos, holiday let changeovers Kato Paphos"
+    eyebrow: "Kato Paphos · Paphos Town"
+    h1: "Property Management in Kato Paphos"
+    lede: "Down by the harbour, most homes are apartments and townhouses in shared buildings. Keyper looks after them for owners abroad — and makes sure a problem behind your door doesn't become your neighbour's problem too."
+    intro_heading: "In a shared building, nothing stays your problem for long"
+    intro_body:
+      - "A villa on a hillside can hide a slow leak for months. An apartment in Kato Paphos can't. Water finds its way into the flat below, a fridge that died in June becomes a smell on the landing, and a balcony drain left blocked over winter sends rainwater somewhere it shouldn't go. By the time anyone tells you, it's usually a dispute as well as a repair."
+      - "Most of the apartments and townhouses here belong to owners who live abroad, some kept for family holidays and many let to visitors through the season. Either way, the property spends a lot of time with nobody inside it — which is exactly when a short, regular visit earns its keep."
+    sections:
+      - heading: "What we look at in an apartment or townhouse"
+        body: "Visits here are shorter than at a villa, but they're focused on the things that cause trouble in a shared building."
+        points:
+          - "Under sinks, around toilets and behind appliances for the first sign of a leak"
+          - "Water heater, roof water tank and solar panel connections where the unit has them"
+          - "Balcony and terrace drains cleared, especially before the winter rain"
+          - "Fridge, freezer and electrics left in the state you asked for"
+          - "Post collected so the door doesn't advertise an empty home"
+      - heading: "Holiday lets near the harbour"
+        body: "Kato Paphos is where a lot of Paphos visitors want to stay, so many apartments here work as short lets. We can run the changeovers — cleaning, fresh linens, restocking and a photo check before the next arrival — and, if you'd like, the letting itself, from listings and calendar to guest messages and check-ins. If you already have an agent, we fit around them."
+      - heading: "Right on our doorstep"
+        body: "Our base is on Tafon ton Vasileon Avenue, in Kato Paphos itself. For a property here, that means a call-out is a short drive rather than a trip across the district, and a quick look after a storm or a guest's message is easy to fit in the same day."
+    faq:
+      - question: "My apartment is in a complex with a management committee. What do you cover?"
+        answer: "Everything inside your own front door and on your balconies, plus keeping an eye on the shared parts as we come and go. If we spot something communal — a broken light, a leaking pipe in a stairwell, a pool problem — we tell you and the committee rather than leave it. Communal repairs themselves stay with the building's management."
+      - question: "What happens if a leak from my apartment reaches the flat below?"
+        answer: "We get in quickly with the keys we already hold, stop the water, and send you photos of what we found and what needs fixing. Our own team can do the repair, and the photo record helps if the neighbour or an insurer needs to see what happened and when."
+      - question: "Is regular care worth it for a small one-bedroom apartment?"
+        answer: "For a flat that's empty most of the year, usually yes. The plan is smaller than a villa's because there's no pool or garden, and the checks it covers — leaks, appliances, drains and post — are the ones that cause the expensive surprises in shared buildings."
+    related: [holiday-home-management-paphos, property-management-chlorakas, plumber-paphos]
+
+  - slug: property-management-yeroskipou
+    kind: area
+    area: Yeroskipou
+    service_type: "Property Management"
+    title: "Property Management in Yeroskipou (Geroskipou) | Keyper"
+    description: "Yeroskipou property management for owners of newer homes. Key holding, inspections, early snagging, damp checks, cleaning and repairs."
+    keywords: "property management Yeroskipou, property management Geroskipou, key holding Yeroskipou, new build maintenance Yeroskipou"
+    eyebrow: "Yeroskipou · Paphos District"
+    h1: "Property Management in Yeroskipou"
+    lede: "Yeroskipou has grown fast, and much of it is new. Keyper looks after homes here through the first few years, when a new build quietly shows you what the developer missed."
+    intro_heading: "A new home still needs watching"
+    intro_body:
+      - "Many owners on the east side of Paphos bought new: an apartment in a recent block, or a house in one of the developments that have spread out from the old village. New feels low-maintenance, and in most ways it is. But the first years are when a building settles and dries out, and when sealant, grout and drainage that weren't quite right start to show it."
+      - "If you live abroad, you aren't there to notice. A hairline crack, a damp patch under a window or a terrace that holds water after rain can all go unseen until they're bigger jobs — and until the developer's responsibility for fixing them has become harder to argue."
+    sections:
+      - heading: "What we watch for in a newer property"
+        body: "Our visits here pay particular attention to the faults that tend to surface after the keys are handed over."
+        points:
+          - "Cracks in plaster and tiling, photographed and dated so you can see if they grow"
+          - "Damp or staining around windows, doors and terrace thresholds"
+          - "Sealant and grout in bathrooms and kitchens starting to fail"
+          - "Terrace, balcony and roof drainage that holds water after rain"
+          - "Doors, shutters and windows that have started to stick or let in draughts"
+      - heading: "Photo records that help with the developer"
+        body: "When something does turn up, a dated photo record from regular visits makes it much easier to raise with the developer while it's still theirs to fix. If you haven't taken the keys yet, our Handover Check inspects the property room by room before you sign and gives you a snag list to work from."
+      - heading: "Family homes, not just holiday flats"
+        body: "Plenty of Yeroskipou houses are proper family homes with gardens, used for long summers or let to long-term tenants. We cover both: garden upkeep and seasonal checks while you're away, or maintenance, repairs and periodic condition checks if the property is let."
+    faq:
+      - question: "My Yeroskipou property is only a year or two old. Does it really need management?"
+        answer: "It needs less than an older house, but the first years are when most construction faults show themselves. Regular visits catch them early, and a dated photo record makes them easier to raise with the developer before any warranty or responsibility period runs out."
+      - question: "Can you help if I haven't collected the keys from the developer yet?"
+        answer: "Yes. Our Handover Check is a one-off inspection of a new build before you accept it, with a photo report and a snag list for the developer. Many owners then move on to a regular care plan once the property is theirs."
+      - question: "Is Yeroskipou the same as Geroskipou?"
+        answer: "Yes, it's the same place spelled two ways, on the east side of Paphos town. We cover the village and the newer developments around it, along with the rest of Paphos district."
+    related: [new-build-handover-inspection-paphos, damp-treatment-waterproofing-paphos, property-management-kato-paphos]
+
   # -------------------------------------------------------------- services
   - slug: villa-management-paphos
     kind: service
@@ -218,7 +290,7 @@ pages:
     area: Paphos
     service_type: "Holiday Home Management"
     title: "Holiday Home Management in Paphos, Cyprus | Keyper"
-    description: "Holiday home management in Paphos for overseas owners and short-let hosts. Guest changeovers, cleaning, linens, welcome packs and 24/7 response."
+    description: "Holiday home management in Paphos for overseas owners and short-let hosts. Guest changeovers, cleaning, linens, welcome packs and fast repairs."
     keywords: "holiday home management Paphos, short let management Cyprus, Airbnb management Paphos, holiday rental management Paphos, changeover cleaning Paphos"
     eyebrow: "Holiday Homes & Short Lets"
     h1: "Holiday Home Management in Paphos"
