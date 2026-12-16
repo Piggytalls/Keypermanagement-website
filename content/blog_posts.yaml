@@ -17,6 +17,67 @@
 
 posts:
 
+  - slug: holiday-let-registration-cyprus
+    date: "2026-12-16"
+    date_display: "16 December 2026"
+    read_time: "6 min read"
+    image: "assets/img/photos/inspections-villa.jpg"
+    eyebrow: "Owner Guide · Renting"
+    title: "Registering a Holiday Let in Cyprus: What Paphos Owners Need | Keyper"
+    description: "How holiday let registration works in Cyprus: the Deputy Ministry of Tourism register, documents, minimum standards, the €222 fee, renewals and listing rules."
+    keywords: "holiday let registration Cyprus, register Airbnb Cyprus, Deputy Ministry of Tourism registration number, self-catering accommodation register Cyprus, short-term rental rules Paphos"
+    h1: "Registering a holiday let in Cyprus: what Paphos owners need to know"
+    lede: "If you want to let your Paphos villa or apartment to holiday guests, registration with the Deputy Ministry of Tourism comes before the first booking, not after it. Here is how the process works, what you need to have ready and what changes once you are registered."
+    sections:
+      - heading: "Do you need to register?"
+        body:
+          - "Yes, if you let a villa, house or apartment to guests for short stays. Under the Cyprus law that regulates hotels and tourist accommodation (Law 34(I)/2019, as amended), a property let this way counts as 'self-service' or self-catering accommodation. It can only be advertised or rented once it is on the Deputy Ministry of Tourism's register and has its own registration number."
+          - "This applies whether you take bookings through Airbnb, Booking.com, your own website or friends of friends. A platform accepting your listing is not the same as being registered. An ordinary long-term tenancy is a different arrangement and is not what this register is for."
+          - "A few limits are worth knowing from the start. The register covers whole properties: you let the villa, house or apartment, not a room in it. It allows up to five bedrooms and ten guests per property. And a property that holds a building permit as a hotel or tourist establishment cannot be registered in this category."
+          - "Before applying, also check that nothing else stops you letting: the rules of your complex, your purchase contract or a mortgage lender's conditions. This is general information, not legal advice; check the current rules with the Deputy Ministry of Tourism or a lawyer before you start letting."
+      - heading: "What to have ready before you apply"
+        body:
+          - "The application is made online through the Deputy Ministry's website, and you upload PDF copies of your documents as you go. Having them scanned before you begin saves a lot of back and forth."
+        points:
+          - "The title deed, or the first page of the building permit or town planning permit, showing the property's permitted use"
+          - "A recent electricity bill for the property, showing its 10-digit premises number"
+          - "A copy of your passport or ID card, or the certificate of incorporation if the property is owned by a company"
+          - "If someone other than the owner will run the letting, the owner's signed authorisation for that person"
+          - "A tax identification number in Cyprus, and a VAT number where the rules require one"
+          - "Insurance covering the property against fire and other risks, plus public liability cover"
+          - "The application form itself, printed, signed and uploaded as the last step"
+      - heading: "The minimum standards the property must meet"
+        body:
+          - "When you apply you declare that the property meets the minimum standards set out in the law. They are practical rather than luxurious, but every item counts, and the Deputy Ministry can inspect a registered property at any time."
+          - "This is where owners abroad are most often caught out. An air conditioning unit whose heating mode has stopped working, or a missing extractor hood, is easy to fix before you apply and awkward to explain after an inspection."
+        points:
+          - "A living area, a sleeping area (a studio is fine), a kitchen or kitchenette and a bathroom; a kitchenette in the living room needs an extractor hood"
+          - "Air conditioning that both cools and heats"
+          - "Hot and cold running water and a proper connection to the drains"
+          - "Lighting in every room and on terraces, and sockets in enclosed rooms"
+          - "No letting while the property or its surroundings are unfinished or being rebuilt"
+          - "No misleading descriptions or photos in your adverts"
+      - heading: "Fees, timings and renewals"
+        body:
+          - "The registration fee is €222. The first registration lasts three years. Renewal is also done online and must be applied for within the three months before the registration expires; a renewed registration then lasts five years."
+          - "Miss that window and the Deputy Ministry says a late renewal is not accepted. You would have to apply again from scratch, with the full set of documents, and the new registration would last only three years. Put the expiry date in your calendar with a reminder three months ahead."
+          - "Also keep your supporting documents current. Insurance policies usually renew every year, and it is the owner's responsibility to keep certificates valid for as long as the property is registered."
+      - heading: "Showing your number, and what happens without one"
+        body:
+          - "Once you are approved you receive a special label and a registration number. The number must appear in every advert and promotion for the property and in related transactions, on every platform you use."
+          - "Since 20 May 2026 an EU regulation on short-term rentals has applied across Europe, Cyprus included. In practice it means booking platforms check the registration number shown in a listing and can be asked to share booking data with the authorities, so an unregistered listing is much more likely to be noticed than it used to be."
+          - "Letting without registration is an offence. The law allows for fines of up to €5,000, or imprisonment, on conviction, and the Deputy Ministry can also impose administrative fines without going to court. It is a risk that is simply not worth taking for the sake of a €222 fee."
+      - heading: "Tax, and the questions to ask an accountant"
+        body:
+          - "The Cyprus Tax Department treats short-term letting of a self-catering property as a commercial activity rather than ordinary rent. Broadly, that means income tax and a GESY (healthcare) contribution on the net profit after allowable costs, and VAT on the letting if you have to register for VAT or choose to. The VAT registration threshold for businesses established in Cyprus is €15,600 of turnover a year; owners who are not established in Cyprus may be treated differently."
+          - "How this applies to you depends on where you are tax resident, whether you own the property personally or through a company, and what else you earn, so speak to an accountant who knows both Cyprus and your home country before the first booking. Keep every invoice for cleaning, repairs, utilities and management from day one: they matter when profit, not rent, is what gets taxed."
+    service_cta:
+      heading: "Want help getting set up?"
+      body: "We can help you with the registration paperwork, get the property ready to meet the standards and then run the changeovers, guest messages and repairs once the bookings start."
+      href: "holiday-home-management-paphos.html"
+      label: "About holiday home management"
+    related: [holiday-let-or-long-term-rental-paphos, questions-to-ask-a-property-manager-paphos, new-build-handover-checklist-cyprus]
+
   - slug: leaving-your-paphos-home-empty-over-winter
     date: "2026-12-01"
     date_display: "1 December 2026"
@@ -176,7 +237,7 @@ posts:
       body: "For holiday lets we handle guest check-ins, cleaning and changeovers. For long-term lets we find and look after tenants, collect rent and manage the end of the tenancy."
       href: "rental-management-paphos.html"
       label: "About rental management"
-    related: [questions-to-ask-a-property-manager-paphos, leaving-your-paphos-home-empty-over-winter, new-build-handover-checklist-cyprus]
+    related: [holiday-let-registration-cyprus, questions-to-ask-a-property-manager-paphos, leaving-your-paphos-home-empty-over-winter]
 
   - slug: questions-to-ask-a-property-manager-paphos
     date: "2026-12-01"
@@ -222,4 +283,4 @@ posts:
       body: "We're happy to answer every one of these before you decide, and we'll send you our visit checklist and a sample photo report."
       href: "contact.html"
       label: "Get a free quote"
-    related: [leaving-your-paphos-home-empty-over-winter, holiday-let-or-long-term-rental-paphos, new-build-handover-checklist-cyprus]
+    related: [holiday-let-registration-cyprus, leaving-your-paphos-home-empty-over-winter, holiday-let-or-long-term-rental-paphos]
